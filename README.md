@@ -2,7 +2,7 @@
 
 A weekly auto-updated list of human/hand mesh and motion recovery papers, with embodied motion-to-robot research.
 
-*Recovery papers: 225 | Embodied papers: 24*
+*Recovery papers: 232 | Embodied papers: 24*
 
 > 🤖 Auto-updated weekly by GitHub Actions (multi-source: arXiv + DBLP + Semantic Scholar + Crossref). Includes arXiv preprints; code links are shown when verified.
 
@@ -90,12 +90,13 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **AJAHR: Amputated Joint Aware 3D Human Mesh Recovery** (ICCV 2025) — [Paper](https://arxiv.org/abs/2509.19939)
 - **ClothHMR: 3D Mesh Recovery of Humans in Diverse Clothing from Single Image** (arXiv 2025) — [Paper](https://arxiv.org/abs/2512.17545) · [Code](https://github.com/starVisionTeam/ClothHMR)
 - **Decoupled Depth-guided Coordinate-aware Network for 3D Human Pose and Shape Estimation** (ICMEW 2025) — [Paper](https://www.semanticscholar.org/paper/5e2acae96ff85f50e8ece2761aaf154164954e79)
-- **DeforHMR: Vision Transformer with Deformable Cross-Attention for 3D Human Mesh Recovery** (3DV 2025) — [Paper](https://www.semanticscholar.org/paper/cd68517b81a9c2da6e1df24bb6429ba8d6a4b20d)
+- **DeforHMR: Vision Transformer with Deformable Cross-Attention for 3D Human Mesh Recovery** (3DV 2025) — [Paper](https://arxiv.org/abs/2411.11214)
 - **DUAL STREAM NETWORKS FOR 3D HUMAN POSE AND SHAPE ESTIMATION** (2025) — [Paper](https://doi.org/10.36227/techrxiv.174889324.44902778/v1)
 - **Efficient 3D Human Pose and Shape Estimation Using Group-Mix Attention in Transformer Models** (2025) — [Paper](https://doi.org/10.5220/0013306400003912)
 - **FastHMR: Accelerating Human Mesh Recovery via Token and Layer Merging with Diffusion Decoding** (WACV 2025) — [Paper](https://arxiv.org/abs/2510.10868)
 - **Fish2Mesh Transformer: 3D Human Mesh Recovery from Egocentric Vision** (ICCV 2025) — [Paper](https://arxiv.org/abs/2503.06089)
-- **HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery** (CVPR 2025) — [Paper](https://doi.org/10.1109/cvpr52734.2025.00601)
+- **HAMSt3R: Human-Aware Multi-view Stereo 3D Reconstruction** (arXiv 2025) — [Paper](https://arxiv.org/abs/2508.16433)
+- **HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery** (CVPR 2025) — [Paper](https://arxiv.org/abs/2412.04456)
 - **In-bed Pressure Image-supported Diffusion for 3D Human Mesh Recovery** (2025) — [Paper](https://www.semanticscholar.org/paper/2c38599eac87d615b0ef1fd0fb397a9836e82fbd)
 - **JFG-HMR: 3D joint feature-guided human mesh recovery with global-local feature fusion** (Computers & graphics 2025) — [Paper](https://www.semanticscholar.org/paper/614ae23b6180f7a277cbdac417e20a1ee6045f54)
 - **Latent-Info and Low-Dimensional Learning for Human Mesh Recovery and Parallel Optimization** (ICME 2025) — [Paper](https://arxiv.org/abs/2510.18267)
@@ -103,7 +104,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **MetricHMSR:Metric Human Mesh and Scene Recovery from Monocular Images** (arXiv 2025) — [Paper](https://arxiv.org/abs/2506.09919)
 - **Multi-Depth Cross-Transformer for 3D Human Mesh Recovery** (MRAI 2025) — [Paper](https://doi.org/10.1109/mrai65197.2025.11135718)
 - **On the Use of Hierarchical Vision Foundation Models for Low-Cost Human Mesh Recovery and Pose Estimation** (arXiv 2025) — [Paper](https://arxiv.org/abs/2510.12660) · [Code](https://github.com/nttcom/TruncHierVFM)
-- **PostoMETRO: Pose Token Enhanced Mesh Transformer for Robust 3D Human Mesh Recovery** (WACV 2025) — [Paper](https://doi.org/10.1109/wacv61041.2025.00465)
+- **PostoMETRO: Pose Token Enhanced Mesh Transformer for Robust 3D Human Mesh Recovery** (WACV 2025) — [Paper](https://arxiv.org/abs/2403.12473)
 - **PressTrack-HMR: Pressure-Based Top-Down Multi-Person Global Human Mesh Recovery** (arXiv 2025) — [Paper](https://arxiv.org/abs/2511.09147) · [Code](https://github.com/Jiayue-Yuan/PressTrack-HMR)
 - **PromptHMR: Promptable Human Mesh Recovery** (arXiv 2025) — [Paper](https://arxiv.org/abs/2504.06397)
 - **Robust 3D Human Mesh Recovery with Silhouette-Assisted Joint Attention Network** (CVIDL 2025) — [Paper](https://doi.org/10.1109/cvidl65390.2025.11085519)
@@ -119,16 +120,20 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **GenHMR: Generative Human Mesh Recovery** (AAAI 2024) — [Paper](https://arxiv.org/abs/2412.14444)
 - **Human Mesh Recovery from Arbitrary Multi-view Images** (arXiv 2024) — [Paper](https://arxiv.org/abs/2403.12434)
 - **HYRE: Hybrid Regressor for 3D Human Pose and Shape Estimation** (TIP 2024) — [Paper](https://www.semanticscholar.org/paper/a58e1145a620203139cca702960d0528d3f01f13)
+- **Incorporating Test-Time Optimization into Training with Dual Networks for Human Mesh Recovery** (arXiv 2024) — [Paper](https://arxiv.org/abs/2401.14121) · [Code](https://github.com/fmx789/Meta-HMR)
 - **LEAPSE: Learning Environment Affordances for 3D Human Pose and Shape Estimation** (TIP 2024) — [Paper](https://www.semanticscholar.org/paper/ec0d0f8d3c7c5a792b19024f67beba8f13ee952d)
 - **Limitations of (Procrustes) Alignment in Assessing Multi-Person Human Pose and Shape Estimation** (arXiv 2024) — [Paper](https://arxiv.org/abs/2409.16861)
 - **LiveHPS: LiDAR-Based Scene-Level Human Pose and Shape Estimation in Free Environment** (CVPR 2024) — [Paper](https://arxiv.org/abs/2402.17171)
 - **LPSNet: End-to-End Human Pose and Shape Estimation with Lensless Imaging** (CVPR 2024) — [Paper](https://arxiv.org/abs/2404.01941)
 - **Multi-HMR: Multi-Person Whole-Body Human Mesh Recovery in a Single Shot** (ECCV 2024) — [Paper](https://arxiv.org/abs/2402.14654) · [Code](https://github.com/naver/multi-hmr)
+- **Multi-Human Mesh Recovery with Transformers** (arXiv 2024) — [Paper](https://arxiv.org/abs/2402.16806)
+- **Multi-RoI Human Mesh Recovery with Camera Consistency and Contrastive Losses** (arXiv 2024) — [Paper](https://arxiv.org/abs/2402.02074) · [Code](https://github.com/CptDiaos/Multi-RoI)
 - **Multi-view human pose and shape estimation via mesh-aligned voxel interpolation** (Information Fusion 2024) — [Paper](https://www.semanticscholar.org/paper/c3aab7081582d74cf3eb67dbd47530be58e01baf)
 - **Neural Localizer Fields for Continuous 3D Human Pose and Shape Estimation** (NeurIPS 2024) — [Paper](https://arxiv.org/abs/2407.07532)
 - **Personalized 3D Human Pose and Shape Refinement** (arXiv 2024) — [Paper](https://arxiv.org/abs/2403.11634)
 - **PostureHMR: Posture Transformation for 3D Human Mesh Recovery** (CVPR 2024) — [Paper](https://www.semanticscholar.org/paper/b3f2e12a4dad49a72a9f34639c7e4165456c8d88)
 - **Rebar: Reference-Based Reasoning for Robust Human Pose and Shape Estimation from Monocular Images** (2024) — [Paper](https://doi.org/10.2139/ssrn.4993426)
+- **Score-Guided Diffusion for 3D Human Recovery** (arXiv 2024) — [Paper](https://arxiv.org/abs/2403.09623)
 - **TokenHMR: Advancing Human Mesh Recovery with a Tokenized Pose Representation** (IEEE 2024) — [Paper](https://arxiv.org/abs/2404.16752)
 - **Utilizing Uncertainty in 2D Pose Detectors for Probabilistic 3D Human Mesh Recovery** (arXiv 2024) — [Paper](https://arxiv.org/abs/2411.16289) · [Code](https://github.com/twehrbein/humr)
 - **VITA: ViT Acceleration for Efficient 3D Human Mesh Recovery via Hardware-Algorithm Co-Design** (Design Automation Conference 2024) — [Paper](https://www.semanticscholar.org/paper/a67db3519c29d667cefb1bf919af079472e3156f)
@@ -196,6 +201,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 
 - **4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction** (arXiv 2026) — [Paper](https://arxiv.org/abs/2610.08782)
 - **CADENCE:Temporally Coherent Whole-Body Human Mesh Recovery that Preserves Expressive Hand Motion** (arXiv 2026) — [Paper](https://arxiv.org/abs/2611.26783)
+- **CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video** (arXiv 2026) — [Paper](https://arxiv.org/abs/2611.40662)
 - **Chatting about Upper-Body Expressive Human Pose and Shape Estimation** (arXiv 2026) — [Paper](https://arxiv.org/abs/2604.17959)
 - **CoEvoer: Collaborative Evolution Transformer for Upper-Body Expressive Human Pose and Shape Estimation** (AAAI 2026) — [Paper](https://www.semanticscholar.org/paper/37352146d25a591d030475bdc1bcc572e92d80ab)
 - **DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos** (SIGGRAPH Asia 2026) — [Paper](https://arxiv.org/abs/2605.18102)
@@ -266,6 +272,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **Action-conditioned contrastive learning for 3D human pose and shape estimation in videos** (2024) — [Paper](https://www.semanticscholar.org/paper/c5f1de15332c8dedf864312ff55655b0c890e082)
 - **ARTS: Semi-Analytical Regressor using Disentangled Skeletal Representations for Human Mesh Recovery from Videos** (ACM MM 2024) — [Paper](https://arxiv.org/abs/2410.15582) · [Code](https://github.com/TangTao-PKU/ARTS)
 - **Dense depth alignment for human pose and shape estimation** (SIVP 2024) — [Paper](https://www.semanticscholar.org/paper/f8e6b9dd9cc81898f8a1bd8603976aca1592bbdd)
+- **Humans as Checkerboards: Calibrating Camera Motion Scale for World-Coordinate Human Mesh Recovery** (arXiv 2024) — [Paper](https://arxiv.org/abs/2407.00574)
 - **Multi-Candidate Motion Modeling for 3D Human Pose and Shape Estimation from Monocular Video** (ICME 2024) — [Paper](https://doi.org/10.1109/icme57554.2024.10687476)
 - **Personalized Graph Generation for Monocular 3D Human Pose and Shape Estimation** (arXiv 2024) — [Paper](https://www.semanticscholar.org/paper/1dca727027fbae9911422d71c798b01f7eb236d5)
 - **RopeTP: Global Human Motion Recovery via Integrating Robust Pose Estimation with Diffusion Trajectory Prior** (arXiv 2024) — [Paper](https://arxiv.org/abs/2410.20358)
@@ -277,7 +284,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **Capturing the motion of every joint: 3D human pose and shape estimation with independent tokens** (ICLR 2023) — [Paper](https://arxiv.org/abs/2303.00298)
 - **Global-to-Local Modeling for Video-Based 3D Human Pose and Shape Estimation** (CVPR 2023) — [Paper](https://arxiv.org/abs/2303.14747) · [Code](https://github.com/sxl142/GLoT)
 - **Joint Path Alignment Framework for 3D Human Pose and Shape Estimation From Video** (IEEE Access 2023) — [Paper](https://www.semanticscholar.org/paper/b7d02320539a4650e67192a6c08d913a724fe1af)
-- **Video Inference for Human Mesh Recovery with Vision Transformer** (FG 2023) — [Paper](https://doi.org/10.1109/fg57933.2023.10042731)
+- **Video Inference for Human Mesh Recovery with Vision Transformer** (FG 2023) — [Paper](https://arxiv.org/abs/2507.08981)
 - **Capturing Humans in Motion: Temporal-Attentive 3D Human Pose and Shape Estimation from Monocular Video** (CVPR 2022) — [Paper](https://arxiv.org/abs/2203.08534)
 - **CLIFF: Carrying Location Information in Full Frames into Human Pose and Shape Estimation** (ECCV 2022) — [Paper](https://arxiv.org/abs/2208.00571) · [Code](https://github.com/huawei-noah/noah-research/tree/master/CLIFF)
 - **Uncertainty-Aware Human Mesh Recovery from Video by Learning Part-Based 3D Dynamics** (ICCV 2021) — [Paper](https://doi.org/10.1109/iccv48922.2021.01215)
@@ -294,7 +301,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 ## Surveys
 
 - **3D Human Pose and Shape Estimation from LiDAR Point Clouds: A Review** (arXiv 2025) — [Paper](https://arxiv.org/abs/2509.12197) · [Code](https://github.com/valeoai/3D-Human-Pose-Shape-Estimation-from-LiDAR)
-- **Deep learning for 3D human pose estimation and mesh recovery: A survey** (Neurocomputing 2024) — [Paper](https://doi.org/10.1016/j.neucom.2024.128049)
+- **Deep learning for 3D human pose estimation and mesh recovery: A survey** (Neurocomputing 2024) — [Paper](https://arxiv.org/abs/2402.18844)
 
 ## Contributing
 

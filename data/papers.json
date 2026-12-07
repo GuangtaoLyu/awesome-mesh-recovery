@@ -609,10 +609,18 @@
    "year": 2025,
    "venue": "International Conference on 3D Vision",
    "url": "https://www.semanticscholar.org/paper/cd68517b81a9c2da6e1df24bb6429ba8d6a4b20d",
-   "arxiv_id": null,
+   "arxiv_id": "2411.11214",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-10-20"
+   "added": "2026-10-20",
+   "abstract": "Human Mesh Recovery (HMR) is an important yet challenging problem with applications across various domains including motion capture, augmented reality, and biomechanics. Accurately predicting human pose parameters from a single image remains a challenging 3D computer vision task. In this work, we introduce DeforHMR, a novel regression-based monocular HMR framework designed to enhance the prediction of human pose parameters using deformable attention transformers. DeforHMR leverages a novel query-agnostic deformable cross-attention mechanism within the transformer decoder to effectively regress the visual features extracted from a frozen pretrained vision transformer (ViT) encoder. The proposed deformable cross-attention mechanism allows the model to attend to relevant spatial features more flexibly and in a data-dependent manner. Equipped with a transformer decoder capable of spatially-nuanced attention, DeforHMR achieves state-of-the-art performance for single-frame regression-based methods on the widely used 3D HMR benchmarks 3DPW and RICH. By pushing the boundary on the field of 3D human mesh recovery through deformable attention, we introduce an new, effective paradigm for decoding local spatial information from large pretrained vision encoders in computer vision",
+   "comment": "11 pages, 5 figures, 3DV2025",
+   "submitted_at": "2024-11-18",
+   "updated_at": "2024-11-18",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "A Twist Representation and Shape Refinement Method for Human Mesh Recovery",
@@ -894,7 +902,13 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "Human mesh recovery (HMR) is crucial in many computer vision applications; from health to arts and entertainment. HMR from monocular images has predominantly been addressed by deterministic methods that output a single prediction for a given 2D image. However, HMR from a single image is an ill-posed problem due to depth ambiguity and occlusions. Probabilistic methods have attempted to address this by generating and fusing multiple plausible 3D reconstructions, but their performance has often lagged behind deterministic approaches. In this paper, we introduce GenHMR, a novel generative framework that reformulates monocular HMR as an image-conditioned generative task, explicitly modeling and mitigating uncertainties in the 2D-to-3D mapping process. GenHMR comprises two key components: (1) a pose tokenizer to convert 3D human poses into a sequence of discrete tokens in a latent space, and (2) an image-conditional masked transformer to learn the probabilistic distributions of the pose tokens, conditioned on the input image prompt along with randomly masked token sequence. During inference, the model samples from the learned conditional distribution to iteratively decode high-confidence pose tokens, thereby reducing 3D reconstruction uncertainties. To further refine the reconstruction, a 2D pose-guided refinement technique is proposed to directly fine-tune the decoded pose tokens in the latent space, which forces the projected 3D body mesh to align with the 2D pose clues. Experiments on benchmark datasets demonstrate that GenHMR significantly outperforms state-of-the-art methods. Project website can be found at https://m-usamasaleem.github.io/publication/GenHMR/GenHMR.html"
+   "abstract": "Human mesh recovery (HMR) is crucial in many computer vision applications; from health to arts and entertainment. HMR from monocular images has predominantly been addressed by deterministic methods that output a single prediction for a given 2D image. However, HMR from a single image is an ill-posed problem due to depth ambiguity and occlusions. Probabilistic methods have attempted to address this by generating and fusing multiple plausible 3D reconstructions, but their performance has often lagged behind deterministic approaches. In this paper, we introduce GenHMR, a novel generative framework that reformulates monocular HMR as an image-conditioned generative task, explicitly modeling and mitigating uncertainties in the 2D-to-3D mapping process. GenHMR comprises two key components: (1) a pose tokenizer to convert 3D human poses into a sequence of discrete tokens in a latent space, and (2) an image-conditional masked transformer to learn the probabilistic distributions of the pose tokens, conditioned on the input image prompt along with randomly masked token sequence. During inference, the model samples from the learned conditional distribution to iteratively decode high-confidence pose tokens, thereby reducing 3D reconstruction uncertainties. To further refine the reconstruction, a 2D pose-guided refinement technique is proposed to directly fine-tune the decoded pose tokens in the latent space, which forces the projected 3D body mesh to align with the 2D pose clues. Experiments on benchmark datasets demonstrate that GenHMR significantly outperforms state-of-the-art methods. Project website can be found at https://m-usamasaleem.github.io/publication/GenHMR/GenHMR.html",
+   "submitted_at": "2024-12-19",
+   "updated_at": "2024-12-19",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "JFG-HMR: 3D joint feature-guided human mesh recovery with global-local feature fusion",
@@ -1038,7 +1052,14 @@
    "abstract": "Although existing video-based 3D human mesh recovery methods have made significant progress, simultaneously estimating human pose and shape from low-resolution image features limits their performance. These image features lack sufficient spatial information about the human body and contain various noises (e.g., background, lighting, and clothing), which often results in inaccurate pose and inconsistent motion. Inspired by the rapid advance in human pose estimation, we discover that compared to image features, skeletons inherently contain accurate human pose and motion. Therefore, we propose a novel semiAnalytical Regressor using disenTangled Skeletal representations for human mesh recovery from videos, called ARTS. Specifically, a skeleton estimation and disentanglement module is proposed to estimate the 3D skeletons from a video and decouple them into disentangled skeletal representations (i.e., joint position, bone length, and human motion). Then, to fully utilize these representations, we introduce a semi-analytical regressor to estimate the parameters of the human mesh model. The regressor consists of three modules: Temporal Inverse Kinematics (TIK), Bone-guided Shape Fitting (BSF), and Motion-Centric Refinement (MCR). TIK utilizes joint position to estimate initial pose parameters and BSF leverages bone length to regress bone-aligned shape parameters. Finally, MCR combines human motion representation with image features to refine the initial human model parameters. Extensive experiments demonstrate that our ARTS surpasses existing state-of-the-art video-based methods in both per-frame accuracy and temporal consistency on popular benchmarks: 3DPW, MPI-INF-3DHP, and Human3.6M. Code is available at https://github.com/TangTao-PKU/ARTS",
    "code_url": "https://github.com/TangTao-PKU/ARTS",
    "code_status": "repository",
-   "code_checked": "2026-11-23"
+   "code_checked": "2026-11-23",
+   "comment": "Accepted by ACM MM 2024. Project page: https://github.com/TangTao-PKU/ARTS",
+   "submitted_at": "2024-10-21",
+   "updated_at": "2024-10-21",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Human Mesh Recovery from Arbitrary Multi-view Images",
@@ -1057,7 +1078,13 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "Human mesh recovery from arbitrary multi-view images involves two characteristics: the arbitrary camera poses and arbitrary number of camera views. Because of the variability, designing a unified framework to tackle this task is challenging. The challenges can be summarized as the dilemma of being able to simultaneously estimate arbitrary camera poses and recover human mesh from arbitrary multi-view images while maintaining flexibility. To solve this dilemma, we propose a divide and conquer framework for Unified Human Mesh Recovery (U-HMR) from arbitrary multi-view images. In particular, U-HMR consists of a decoupled structure and two main components: camera and body decoupling (CBD), camera pose estimation (CPE), and arbitrary view fusion (AVF). As camera poses and human body mesh are independent of each other, CBD splits the estimation of them into two sub-tasks for two individual sub-networks (ie, CPE and AVF) to handle respectively, thus the two sub-tasks are disentangled. In CPE, since each camera pose is unrelated to the others, we adopt a shared MLP to process all views in a parallel way. In AVF, in order to fuse multi-view information and make the fusion operation independent of the number of views, we introduce a transformer decoder with a SMPL parameters query token to extract cross-view features for mesh recovery. To demonstrate the efficacy and flexibility of the proposed framework and effect of each component, we conduct extensive experiments on three public datasets: Human3.6M, MPI-INF-3DHP, and TotalCapture"
+   "abstract": "Human mesh recovery from arbitrary multi-view images involves two characteristics: the arbitrary camera poses and arbitrary number of camera views. Because of the variability, designing a unified framework to tackle this task is challenging. The challenges can be summarized as the dilemma of being able to simultaneously estimate arbitrary camera poses and recover human mesh from arbitrary multi-view images while maintaining flexibility. To solve this dilemma, we propose a divide and conquer framework for Unified Human Mesh Recovery (U-HMR) from arbitrary multi-view images. In particular, U-HMR consists of a decoupled structure and two main components: camera and body decoupling (CBD), camera pose estimation (CPE), and arbitrary view fusion (AVF). As camera poses and human body mesh are independent of each other, CBD splits the estimation of them into two sub-tasks for two individual sub-networks (ie, CPE and AVF) to handle respectively, thus the two sub-tasks are disentangled. In CPE, since each camera pose is unrelated to the others, we adopt a shared MLP to process all views in a parallel way. In AVF, in order to fuse multi-view information and make the fusion operation independent of the number of views, we introduce a transformer decoder with a SMPL parameters query token to extract cross-view features for mesh recovery. To demonstrate the efficacy and flexibility of the proposed framework and effect of each component, we conduct extensive experiments on three public datasets: Human3.6M, MPI-INF-3DHP, and TotalCapture",
+   "submitted_at": "2024-03-19",
+   "updated_at": "2024-06-17",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Distribution and Depth-Aware Transformers for 3D Human Mesh Recovery",
@@ -1076,7 +1103,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "Precise Human Mesh Recovery (HMR) with in-the-wild data is a formidable challenge and is often hindered by depth ambiguities and reduced precision. Existing works resort to either pose priors or multi-modal data such as multi-view or point cloud information, though their methods often overlook the valuable scene-depth information inherently present in a single image. Moreover, achieving robust HMR for out-of-distribution (OOD) data is exceedingly challenging due to inherent variations in pose, shape and depth. Consequently, understanding the underlying distribution becomes a vital subproblem in modeling human forms. Motivated by the need for unambiguous and robust human modeling, we introduce Distribution and depth-aware human mesh recovery (D2A-HMR), an end-to-end transformer architecture meticulously designed to minimize the disparity between distributions and incorporate scene-depth leveraging prior depth information. Our approach demonstrates superior performance in handling OOD data in certain scenarios while consistently achieving competitive results against state-of-the-art HMR methods on controlled datasets"
+   "abstract": "Precise Human Mesh Recovery (HMR) with in-the-wild data is a formidable challenge and is often hindered by depth ambiguities and reduced precision. Existing works resort to either pose priors or multi-modal data such as multi-view or point cloud information, though their methods often overlook the valuable scene-depth information inherently present in a single image. Moreover, achieving robust HMR for out-of-distribution (OOD) data is exceedingly challenging due to inherent variations in pose, shape and depth. Consequently, understanding the underlying distribution becomes a vital subproblem in modeling human forms. Motivated by the need for unambiguous and robust human modeling, we introduce Distribution and depth-aware human mesh recovery (D2A-HMR), an end-to-end transformer architecture meticulously designed to minimize the disparity between distributions and incorporate scene-depth leveraging prior depth information. Our approach demonstrates superior performance in handling OOD data in certain scenarios while consistently achieving competitive results against state-of-the-art HMR methods on controlled datasets",
+   "comment": "Submitted to 21st International Conference on Robots and Vision (CRV'24), Guelph, Ontario, Canada",
+   "submitted_at": "2024-03-14",
+   "updated_at": "2024-03-14",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "LiDAR-HMR: 3D Human Mesh Recovery From LiDAR",
@@ -1170,10 +1204,17 @@
    "year": 2025,
    "venue": "2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
    "url": "https://doi.org/10.1109/wacv61041.2025.00465",
-   "arxiv_id": null,
+   "arxiv_id": "2403.12473",
    "source": "crossref",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-10-20"
+   "added": "2026-10-20",
+   "abstract": "With the recent advancements in single-image-based human mesh recovery, there is a growing interest in enhancing its performance in certain extreme scenarios, such as occlusion, while maintaining overall model accuracy. Although obtaining accurately annotated 3D human poses under occlusion is challenging, there is still a wealth of rich and precise 2D pose annotations that can be leveraged. However, existing works mostly focus on directly leveraging 2D pose coordinates to estimate 3D pose and mesh. In this paper, we present PostoMETRO($\\textbf{Pos}$e $\\textbf{to}$ken enhanced $\\textbf{ME}$sh $\\textbf{TR}$ansf$\\textbf{O}$rmer), which integrates occlusion-resilient 2D pose representation into transformers in a token-wise manner. Utilizing a specialized pose tokenizer, we efficiently condense 2D pose data to a compact sequence of pose tokens and feed them to the transformer together with the image tokens. This process not only ensures a rich depiction of texture from the image but also fosters a robust integration of pose and image information. Subsequently, these combined tokens are queried by vertex and joint tokens to decode 3D coordinates of mesh vertices and human joints. Facilitated by the robust pose token representation and the effective combination, we are able to produce more precise 3D coordinates, even under extreme scenarios like occlusion. Experiments on both standard and occlusion-specific benchmarks demonstrate the effectiveness of PostoMETRO. Qualitative results further illustrate the clarity of how 2D pose can help 3D reconstruction. Code will be made available",
+   "submitted_at": "2024-03-19",
+   "updated_at": "2024-03-19",
+   "sources": [
+    "arxiv",
+    "crossref"
+   ]
   },
   {
    "title": "MuNet: A Mutualistic Network for Joint 3D Human Mesh Recovery and 3D Clothed Human Reconstruction from Single Images",
@@ -1257,10 +1298,18 @@
    "year": 2025,
    "venue": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
    "url": "https://doi.org/10.1109/cvpr52734.2025.00601",
-   "arxiv_id": null,
+   "arxiv_id": "2412.04456",
    "source": "crossref",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-10-20"
+   "added": "2026-10-20",
+   "abstract": "We introduce a novel method for human shape and pose recovery that can fully leverage multiple static views. We target fixed-multiview people monitoring, including elderly care and safety monitoring, in which calibrated cameras can be installed at the corners of a room or an open space but whose configuration may vary depending on the environment. Our key idea is to formulate it as neural optimization. We achieve this with HeatFormer, a neural optimizer that iteratively refines the SMPL parameters given multiview images, which is fundamentally agonistic to the configuration of views. HeatFormer realizes this SMPL parameter estimation as heat map generation and alignment with a novel transformer encoder and decoder. We demonstrate the effectiveness of HeatFormer including its accuracy, robustness to occlusion, and generalizability through an extensive set of experiments. We believe HeatFormer can serve a key role in passive human behavior modeling",
+   "comment": "To be published in CVPR 2025",
+   "submitted_at": "2024-12-05",
+   "updated_at": "2025-03-25",
+   "sources": [
+    "arxiv",
+    "crossref"
+   ]
   },
   {
    "title": "Deep learning for 3D human pose estimation and mesh recovery: A survey",
@@ -1272,10 +1321,17 @@
    "year": 2024,
    "venue": "Neurocomputing",
    "url": "https://doi.org/10.1016/j.neucom.2024.128049",
-   "arxiv_id": null,
+   "arxiv_id": "2402.18844",
    "source": "crossref",
    "category": "Surveys",
-   "added": "2026-10-20"
+   "added": "2026-10-20",
+   "abstract": "3D human pose estimation and mesh recovery have attracted widespread research interest in many areas, such as computer vision, autonomous driving, and robotics. Deep learning on 3D human pose estimation and mesh recovery has recently thrived, with numerous methods proposed to address different problems in this area. In this paper, to stimulate future research, we present a comprehensive review of recent progress over the past five years in deep learning methods for this area by delving into over 200 references. To the best of our knowledge, this survey is arguably the first to comprehensively cover deep learning methods for 3D human pose estimation, including both single-person and multi-person approaches, as well as human mesh recovery, encompassing methods based on explicit models and implicit representations. We also present comparative results on several publicly available datasets, together with insightful observations and inspiring future research directions. A regularly updated project page can be found at https://github.com/liuyangme/SOTA-3DHPE-HMR",
+   "submitted_at": "2024-02-29",
+   "updated_at": "2024-07-03",
+   "sources": [
+    "arxiv",
+    "crossref"
+   ]
   },
   {
    "title": "Multi-Depth Cross-Transformer for 3D Human Mesh Recovery",
@@ -1422,10 +1478,18 @@
    "year": 2023,
    "venue": "2023 IEEE 17th International Conference on Automatic Face and Gesture Recognition (FG)",
    "url": "https://doi.org/10.1109/fg57933.2023.10042731",
-   "arxiv_id": null,
+   "arxiv_id": "2507.08981",
    "source": "crossref",
    "category": "Motion & Temporal Recovery",
-   "added": "2026-10-20"
+   "added": "2026-10-20",
+   "abstract": "Human Mesh Recovery (HMR) from an image is a challenging problem because of the inherent ambiguity of the task. Existing HMR methods utilized either temporal information or kinematic relationships to achieve higher accuracy, but there is no method using both. Hence, we propose \"Video Inference for Human Mesh Recovery with Vision Transformer (HMR-ViT)\" that can take into account both temporal and kinematic information. In HMR-ViT, a Temporal-kinematic Feature Image is constructed using feature vectors obtained from video frames by an image encoder. When generating the feature image, we use a Channel Rearranging Matrix (CRM) so that similar kinematic features could be located spatially close together. The feature image is then further encoded using Vision Transformer, and the SMPL pose and shape parameters are finally inferred using a regression network. Extensive evaluation on the 3DPW and Human3.6M datasets indicates that our method achieves a competitive performance in HMR",
+   "comment": "Accepted to IEEE FG 2023",
+   "submitted_at": "2025-07-11",
+   "updated_at": "2025-07-11",
+   "sources": [
+    "arxiv",
+    "crossref"
+   ]
   },
   {
    "title": "Template based Human Pose and Shape Estimation from a Single RGB-D Image",
@@ -4595,6 +4659,165 @@
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-30"
+  },
+  {
+   "title": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+   "authors": [
+    "Sangjun Noh",
+    "Jongwon Kim",
+    "Dongwoo Nam",
+    "Donghyun Hwang",
+    "Kyoobin Lee"
+   ],
+   "year": 2026,
+   "submitted_at": "2026-11-30",
+   "updated_at": "2026-11-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2611.40662",
+   "arxiv_id": "2611.40662",
+   "abstract": "Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots. For robots learning from human videos, the object trajectory is particularly important. While hand estimators already perform well, the object is often occluded by the hands and remains hard to track. Single-frame methods lose consistency when chained over a video. Generative trajectory priors keep the interaction plausible over time, but rely on separate object pose estimators or external contact labels to locate the object. These estimators ignore how hands and objects move together and often fail under such occlusion. We propose CATCH, a diffusion prior that locates the object in egocentric video without an object pose estimator, given the object template, camera trajectory and visible masks. Conditioned on frozen 3D geometry and appearance features from visual foundation models, CATCH refines an off-the-shelf hand track while jointly generating the 6-DoF object trajectory and per-hand contact. A short refinement guided by the sampled contact then aligns this initial estimate with the masks, without an external contact model. CATCH achieves state-of-the-art object pose accuracy on HOT3D while improving its input hand track, and transfers to H2O without fine-tuning. We further demonstrate that its object trajectories more than double the success rate of physics-based robot retargeting over a dedicated object pose estimator. Project page: https://dinnno.github.io/catch",
+   "comment": "Main paper: 8 pages, supplementary material: 5 pages",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-07"
+  },
+  {
+   "title": "HAMSt3R: Human-Aware Multi-view Stereo 3D Reconstruction",
+   "authors": [
+    "Sara Rojas",
+    "Matthieu Armando",
+    "Bernard Ghamen",
+    "Philippe Weinzaepfel",
+    "Vincent Leroy",
+    "Gregory Rogez"
+   ],
+   "year": 2025,
+   "submitted_at": "2025-08-22",
+   "updated_at": "2025-08-22",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2508.16433",
+   "arxiv_id": "2508.16433",
+   "abstract": "Recovering the 3D geometry of a scene from a sparse set of uncalibrated images is a long-standing problem in computer vision. While recent learning-based approaches such as DUSt3R and MASt3R have demonstrated impressive results by directly predicting dense scene geometry, they are primarily trained on outdoor scenes with static environments and struggle to handle human-centric scenarios. In this work, we introduce HAMSt3R, an extension of MASt3R for joint human and scene 3D reconstruction from sparse, uncalibrated multi-view images. First, we exploit DUNE, a strong image encoder obtained by distilling, among others, the encoders from MASt3R and from a state-of-the-art Human Mesh Recovery (HMR) model, multi-HMR, for a better understanding of scene geometry and human bodies. Our method then incorporates additional network heads to segment people, estimate dense correspondences via DensePose, and predict depth in human-centric environments, enabling a more comprehensive 3D reconstruction. By leveraging the outputs of our different heads, HAMSt3R produces a dense point map enriched with human semantic information in 3D. Unlike existing methods that rely on complex optimization pipelines, our approach is fully feed-forward and efficient, making it suitable for real-world applications. We evaluate our model on EgoHumans and EgoExo4D, two challenging benchmarks con taining diverse human-centric scenarios. Additionally, we validate its generalization to traditional multi-view stereo and multi-view pose regression tasks. Our results demonstrate that our method can reconstruct humans effectively while preserving strong performance in general 3D reconstruction tasks, bridging the gap between human and scene understanding in 3D vision",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-07"
+  },
+  {
+   "title": "Humans as Checkerboards: Calibrating Camera Motion Scale for World-Coordinate Human Mesh Recovery",
+   "authors": [
+    "Fengyuan Yang",
+    "Kerui Gu",
+    "Ha Linh Nguyen",
+    "Tze Ho Elden Tse",
+    "Angela Yao"
+   ],
+   "year": 2024,
+   "submitted_at": "2024-06-30",
+   "updated_at": "2024-12-12",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2407.00574",
+   "arxiv_id": "2407.00574",
+   "abstract": "Accurate camera motion estimation is essential for recovering global human motion in world coordinates from RGB video inputs. SLAM is widely used for estimating camera trajectory and point cloud, but monocular SLAM does so only up to an unknown scale factor. Previous works estimate the scale factor through optimization, but this is unreliable and time-consuming. This paper presents an optimization-free scale calibration framework, Human as Checkerboard (HAC). HAC innovatively leverages the human body predicted by human mesh recovery model as a calibration reference. Specifically, it uses the absolute depth of human-scene contact joints as references to calibrate the corresponding relative scene depth from SLAM. HAC benefits from geometric priors encoded in human mesh recovery models to estimate the SLAM scale and achieves precise global human motion estimation. Simple yet powerful, our method sets a new state-of-the-art performance for global human mesh estimation tasks, reducing motion errors by 50% over prior local-to-global methods while using 100$\\times$ less inference time than optimization-based methods. Project page: https://martayang.github.io/HAC",
+   "comment": "13 pages, 11 figures, 6 tables",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Motion & Temporal Recovery",
+   "added": "2026-12-07"
+  },
+  {
+   "title": "Incorporating Test-Time Optimization into Training with Dual Networks for Human Mesh Recovery",
+   "authors": [
+    "Yongwei Nie",
+    "Mingxian Fan",
+    "Chengjiang Long",
+    "Qing Zhang",
+    "Jian Zhu",
+    "Xuemiao Xu"
+   ],
+   "year": 2024,
+   "submitted_at": "2024-01-25",
+   "updated_at": "2024-10-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2401.14121",
+   "arxiv_id": "2401.14121",
+   "abstract": "Human Mesh Recovery (HMR) is the task of estimating a parameterized 3D human mesh from an image. There is a kind of methods first training a regression model for this problem, then further optimizing the pretrained regression model for any specific sample individually at test time. However, the pretrained model may not provide an ideal optimization starting point for the test-time optimization. Inspired by meta-learning, we incorporate the test-time optimization into training, performing a step of test-time optimization for each sample in the training batch before really conducting the training optimization over all the training samples. In this way, we obtain a meta-model, the meta-parameter of which is friendly to the test-time optimization. At test time, after several test-time optimization steps starting from the meta-parameter, we obtain much higher HMR accuracy than the test-time optimization starting from the simply pretrained regression model. Furthermore, we find test-time HMR objectives are different from training-time objectives, which reduces the effectiveness of the learning of the meta-model. To solve this problem, we propose a dual-network architecture that unifies the training-time and test-time objectives. Our method, armed with meta-learning and the dual networks, outperforms state-of-the-art regression-based and optimization-based HMR approaches, as validated by the extensive experiments. The codes are available at https://github.com/fmx789/Meta-HMR",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-07",
+   "code_url": "https://github.com/fmx789/Meta-HMR",
+   "code_status": "repository",
+   "code_checked": "2026-12-07"
+  },
+  {
+   "title": "Multi-RoI Human Mesh Recovery with Camera Consistency and Contrastive Losses",
+   "authors": [
+    "Yongwei Nie",
+    "Changzhen Liu",
+    "Chengjiang Long",
+    "Qing Zhang",
+    "Guiqing Li",
+    "Hongmin Cai"
+   ],
+   "year": 2024,
+   "submitted_at": "2024-02-03",
+   "updated_at": "2024-10-01",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2402.02074",
+   "arxiv_id": "2402.02074",
+   "abstract": "Besides a 3D mesh, Human Mesh Recovery (HMR) methods usually need to estimate a camera for computing 2D reprojection loss. Previous approaches may encounter the following problem: both the mesh and camera are not correct but the combination of them can yield a low reprojection loss. To alleviate this problem, we define multiple RoIs (region of interest) containing the same human and propose a multiple-RoI-based HMR method. Our key idea is that with multiple RoIs as input, we can estimate multiple local cameras and have the opportunity to design and apply additional constraints between cameras to improve the accuracy of the cameras and, in turn, the accuracy of the corresponding 3D mesh. To implement this idea, we propose a RoI-aware feature fusion network by which we estimate a 3D mesh shared by all RoIs as well as local cameras corresponding to the RoIs. We observe that local cameras can be converted to the camera of the full image through which we construct a local camera consistency loss as the additional constraint imposed on local cameras. Another benefit of introducing multiple RoIs is that we can encapsulate our network into a contrastive learning framework and apply a contrastive loss to regularize the training of our network. Experiments demonstrate the effectiveness of our multi-RoI HMR method and superiority to recent prior arts. Our code is available at https://github.com/CptDiaos/Multi-RoI",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-07",
+   "code_url": "https://github.com/CptDiaos/Multi-RoI",
+   "code_status": "repository",
+   "code_checked": "2026-12-07"
+  },
+  {
+   "title": "Score-Guided Diffusion for 3D Human Recovery",
+   "authors": [
+    "Anastasis Stathopoulos",
+    "Ligong Han",
+    "Dimitris Metaxas"
+   ],
+   "year": 2024,
+   "submitted_at": "2024-03-14",
+   "updated_at": "2024-03-14",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2403.09623",
+   "arxiv_id": "2403.09623",
+   "abstract": "We present Score-Guided Human Mesh Recovery (ScoreHMR), an approach for solving inverse problems for 3D human pose and shape reconstruction. These inverse problems involve fitting a human body model to image observations, traditionally solved through optimization techniques. ScoreHMR mimics model fitting approaches, but alignment with the image observation is achieved through score guidance in the latent space of a diffusion model. The diffusion model is trained to capture the conditional distribution of the human model parameters given an input image. By guiding its denoising process with a task-specific score, ScoreHMR effectively solves inverse problems for various applications without the need for retraining the task-agnostic diffusion model. We evaluate our approach on three settings/applications. These are: (i) single-frame model fitting; (ii) reconstruction from multiple uncalibrated views; (iii) reconstructing humans in video sequences. ScoreHMR consistently outperforms all optimization baselines on popular benchmarks across all settings. We make our code and models available at the https://statho.github.io/ScoreHMR",
+   "comment": "CVPR 2024 (project page: https://statho.github.io/ScoreHMR)",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-07"
+  },
+  {
+   "title": "Multi-Human Mesh Recovery with Transformers",
+   "authors": [
+    "Zeyu Wang",
+    "Zhenzhen Weng",
+    "Serena Yeung-Levy"
+   ],
+   "year": 2024,
+   "submitted_at": "2024-02-26",
+   "updated_at": "2024-02-26",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2402.16806",
+   "arxiv_id": "2402.16806",
+   "abstract": "Conventional approaches to human mesh recovery predominantly employ a region-based strategy. This involves initially cropping out a human-centered region as a preprocessing step, with subsequent modeling focused on this zoomed-in image. While effective for single figures, this pipeline poses challenges when dealing with images featuring multiple individuals, as different people are processed separately, often leading to inaccuracies in relative positioning. Despite the advantages of adopting a whole-image-based approach to address this limitation, early efforts in this direction have fallen short in performance compared to recent region-based methods. In this work, we advocate for this under-explored area of modeling all people at once, emphasizing its potential for improved accuracy in multi-person scenarios through considering all individuals simultaneously and leveraging the overall context and interactions. We introduce a new model with a streamlined transformer-based design, featuring three critical design choices: multi-scale feature incorporation, focused attention mechanisms, and relative joint supervision. Our proposed model demonstrates a significant performance improvement, surpassing state-of-the-art region-based and whole-image-based methods on various benchmarks involving multiple individuals",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-07"
   }
  ]
 }

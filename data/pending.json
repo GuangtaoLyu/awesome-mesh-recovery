@@ -1,6 +1,34 @@
 {
  "candidates": [
   {
+   "title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
+   "year": 2026,
+   "submitted_at": "2026-12-02",
+   "updated_at": "2026-12-02",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03132",
+   "arxiv_id": "2612.03132",
+   "abstract": "Recovering metric geometry from a single image remains challenging for monocular depth and point-map estimators. Human body size provides a physical reference for scene scale, yet this information remains underutilized, with human depths and scales often poorly estimated. We present H-MoGe, a model that leverages human-scale cues to refine metric monocular geometry. We obtain person-specific depth cues from off-the-shelf human mesh recovery models. A Human-Scene Interaction (HSI) module relates human-scale cues to the surrounding scene, followed by a Detail Refinement module that updates the initial depth. We combine human-scale supervision with a Human-Context Affine Coherence (HCAC) loss to maintain consistency between people and their surroundings during depth refinement. Experiments demonstrate improvements in both metric depth accuracy and human-scale plausibility. Across six evaluation sources, mean AbsRel decreases from 0.1863 to 0.1308 relative to MoGe-3, while the human-scale anomaly rate beyond $3σ$ on OASIS drops from 41.54% to 2.27%",
+   "comment": "",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+   "year": 2026,
+   "submitted_at": "2026-11-28",
+   "updated_at": "2026-11-28",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2611.38651",
+   "arxiv_id": "2611.38651",
+   "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recovery fidelity and executability as separate objectives, although human motion and robot action describe the same underlying aligned movement. We introduce ExecHMR, which jointly models human motion recovery and robot action prediction in a single training stage through inter-frame transition reasoning. ExecHMR uses a shared temporal Transformer with human reconstruction and temporal action branches, learning inter-frame transition dynamics for reliable execution from controller commands recorded in closed-loop simulation. To unify the two branches around this shared movement, bidirectional kinematic alignment matches label-relative residuals in a common kinematic space and alternates teacher roles, enabling mutual guidance while preserving single-pass inference. On test videos from 3DPW, EMDB and RICH, ExecHMR achieves 86.0% execution success, compared with 79.7% for GENMO and 76.3% for FlowHMR, leading all six baselines with the largest gains on fast motions. It also achieves the lowest camera-space errors on 3DPW and EMDB-1 among compared methods, and we demonstrate deployment on a physical humanoid",
+   "comment": "Submitted to CVPR2027",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
+  },
+  {
    "title": "Rhythmic Fitness Beat 'Em All using Real-Time Monocular Human Pose Estimation",
    "year": 2026,
    "submitted_at": "2026-11-06",
@@ -85,6 +113,20 @@
    "first_seen": "2026-11-30"
   },
   {
+   "title": "PHD: Personalized 3D Human Body Fitting with Point Diffusion",
+   "year": 2025,
+   "submitted_at": "2025-08-28",
+   "updated_at": "2025-08-28",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2508.21257",
+   "arxiv_id": "2508.21257",
+   "abstract": "We introduce PHD, a novel approach for personalized 3D human mesh recovery (HMR) and body fitting that leverages user-specific shape information to improve pose estimation accuracy from videos. Traditional HMR methods are designed to be user-agnostic and optimized for generalization. While these methods often refine poses using constraints derived from the 2D image to improve alignment, this process compromises 3D accuracy by failing to jointly account for person-specific body shapes and the plausibility of 3D poses. In contrast, our pipeline decouples this process by first calibrating the user's body shape and then employing a personalized pose fitting process conditioned on that shape. To achieve this, we develop a body shape-conditioned 3D pose prior, implemented as a Point Diffusion Transformer, which iteratively guides the pose fitting via a Point Distillation Sampling loss. This learned 3D pose prior effectively mitigates errors arising from an over-reliance on 2D constraints. Consequently, our approach improves not only pelvis-aligned pose accuracy but also absolute pose accuracy -- an important metric often overlooked by prior work. Furthermore, our method is highly data-efficient, requiring only synthetic data for training, and serves as a versatile plug-and-play module that can be seamlessly integrated with existing 3D pose estimators to enhance their performance. Project page: https://phd-pose.github.io/",
+   "comment": "ICCV 2025, 19 pages, 18 figures",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
+  },
+  {
    "title": "Learnable SMPLify: A Neural Solution for Optimization-Free Human Pose Inverse Kinematics",
    "year": 2025,
    "submitted_at": "2025-08-19",
@@ -99,6 +141,34 @@
    "first_seen": "2026-11-30"
   },
   {
+   "title": "MeshMamba: State Space Models for Articulated 3D Mesh Generation and Reconstruction",
+   "year": 2025,
+   "submitted_at": "2025-07-21",
+   "updated_at": "2025-07-21",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2507.15212",
+   "arxiv_id": "2507.15212",
+   "abstract": "In this paper, we introduce MeshMamba, a neural network model for learning 3D articulated mesh models by employing the recently proposed Mamba State Space Models (Mamba-SSMs). MeshMamba is efficient and scalable in handling a large number of input tokens, enabling the generation and reconstruction of body mesh models with more than 10,000 vertices, capturing clothing and hand geometries. The key to effectively learning MeshMamba is the serialization technique of mesh vertices into orderings that are easily processed by Mamba. This is achieved by sorting the vertices based on body part annotations or the 3D vertex locations of a template mesh, such that the ordering respects the structure of articulated shapes. Based on MeshMamba, we design 1) MambaDiff3D, a denoising diffusion model for generating 3D articulated meshes and 2) Mamba-HMR, a 3D human mesh recovery model that reconstructs a human body shape and pose from a single image. Experimental results showed that MambaDiff3D can generate dense 3D human meshes in clothes, with grasping hands, etc., and outperforms previous approaches in the 3D human shape generation task. Additionally, Mamba-HMR extends the capabilities of previous non-parametric human mesh recovery approaches, which were limited to handling body-only poses using around 500 vertex tokens, to the whole-body setting with face and hands, while achieving competitive performance in (near) real-time",
+   "comment": "Accepted at ICCV2025",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Efficient 2D to Full 3D Human Pose Uplifting including Joint Rotations",
+   "year": 2025,
+   "submitted_at": "2025-04-14",
+   "updated_at": "2025-04-14",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2504.09953",
+   "arxiv_id": "2504.09953",
+   "abstract": "In sports analytics, accurately capturing both the 3D locations and rotations of body joints is essential for understanding an athlete's biomechanics. While Human Mesh Recovery (HMR) models can estimate joint rotations, they often exhibit lower accuracy in joint localization compared to 3D Human Pose Estimation (HPE) models. Recent work addressed this limitation by combining a 3D HPE model with inverse kinematics (IK) to estimate both joint locations and rotations. However, IK is computationally expensive. To overcome this, we propose a novel 2D-to-3D uplifting model that directly estimates 3D human poses, including joint rotations, in a single forward pass. We investigate multiple rotation representations, loss functions, and training strategies - both with and without access to ground truth rotations. Our models achieve state-of-the-art accuracy in rotation estimation, are 150 times faster than the IK-based approach, and surpass HMR models in joint localization precision",
+   "comment": "accepted at CVSports@CVPR'25",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
+  },
+  {
    "title": "PI-HMR: Towards Robust In-bed Temporal Human Shape Reconstruction with Contact Pressure Sensing",
    "year": 2025,
    "submitted_at": "2025-02-27",
@@ -111,6 +181,20 @@
    "source": "arxiv",
    "track": "core",
    "first_seen": "2026-11-30"
+  },
+  {
+   "title": "BLADE: Single-view Body Mesh Learning through Accurate Depth Estimation",
+   "year": 2024,
+   "submitted_at": "2024-12-11",
+   "updated_at": "2024-12-11",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2412.08640",
+   "arxiv_id": "2412.08640",
+   "abstract": "Single-image human mesh recovery is a challenging task due to the ill-posed nature of simultaneous body shape, pose, and camera estimation. Existing estimators work well on images taken from afar, but they break down as the person moves close to the camera. Moreover, current methods fail to achieve both accurate 3D pose and 2D alignment at the same time. Error is mainly introduced by inaccurate perspective projection heuristically derived from orthographic parameters. To resolve this long-standing challenge, we present our method BLADE which accurately recovers perspective parameters from a single image without heuristic assumptions. We start from the inverse relationship between perspective distortion and the person's Z-translation Tz, and we show that Tz can be reliably estimated from the image. We then discuss the important role of Tz for accurate human mesh recovery estimated from close-range images. Finally, we show that, once Tz and the 3D human mesh are estimated, one can accurately recover the focal length and full 3D translation. Extensive experiments on standard benchmarks and real-world close-range images show that our method is the first to accurately recover projection parameters from a single image, and consequently attain state-of-the-art accuracy on 3D pose estimation and 2D alignment for a wide range of images. https://research.nvidia.com/labs/amri/projects/blade/",
+   "comment": "",
+   "source": "arxiv",
+   "track": "core",
+   "first_seen": "2026-12-07"
   },
   {
    "title": "Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects",
