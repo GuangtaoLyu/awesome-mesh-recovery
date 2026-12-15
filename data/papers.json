@@ -831,7 +831,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "Recovering a 3D human mesh from a single RGB image is a challenging task due to depth ambiguity and self-occlusion, resulting in a high degree of uncertainty. Meanwhile, diffusion models have recently seen much success in generating high-quality outputs by progressively denoising noisy inputs. Inspired by their capability, we explore a diffusion-based approach for human mesh recovery, and propose a Human Mesh Diffusion (HMDiff) framework which frames mesh recovery as a reverse diffusion process. We also propose a Distribution Alignment Technique (DAT) that infuses prior distribution information into the mesh distribution diffusion process, and provides useful prior knowledge to facilitate the mesh recovery task. Our method achieves state-of-the-art performance on three widely used datasets. Project page: https://gongjia0208.github.io/HMDiff/"
+   "abstract": "Recovering a 3D human mesh from a single RGB image is a challenging task due to depth ambiguity and self-occlusion, resulting in a high degree of uncertainty. Meanwhile, diffusion models have recently seen much success in generating high-quality outputs by progressively denoising noisy inputs. Inspired by their capability, we explore a diffusion-based approach for human mesh recovery, and propose a Human Mesh Diffusion (HMDiff) framework which frames mesh recovery as a reverse diffusion process. We also propose a Distribution Alignment Technique (DAT) that infuses prior distribution information into the mesh distribution diffusion process, and provides useful prior knowledge to facilitate the mesh recovery task. Our method achieves state-of-the-art performance on three widely used datasets. Project page: https://gongjia0208.github.io/HMDiff/",
+   "comment": "Accepted to ICCV 2023",
+   "submitted_at": "2023-08-25",
+   "updated_at": "2023-10-25",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Learning Analytical Posterior Probability for Human Mesh Recovery",
@@ -991,7 +998,14 @@
    "source": "s2",
    "category": "Occlusion & In-the-Wild Recovery",
    "added": "2026-10-20",
-   "abstract": "In this study, we focus on the problem of 3D human mesh recovery from a single image under obscured conditions. Most state-of-the-art methods aim to improve 2D alignment technologies, such as spatial averaging and 2D joint sampling. However, they tend to neglect the crucial aspect of 3D alignment by improving 3D representations. Furthermore, recent methods struggle to separate the target human from occlusion or background in crowded scenes as they optimize the 3D space of target human with 3D joint coordinates as local supervision. To address these issues, a desirable method would involve a framework for fusing 2D and 3D features and a strategy for optimizing the 3D space globally. Therefore, this paper presents 3D JOint contrastive learning with TRansformers (JOTR) framework for handling occluded 3D human mesh recovery. Our method includes an encoder-decoder transformer architecture to fuse 2D and 3D representations for achieving 2D$\\&$3D aligned results in a coarse-to-fine manner and a novel 3D joint contrastive learning approach for adding explicitly global supervision for the 3D feature space. The contrastive learning approach includes two contrastive losses: joint-to-joint contrast for enhancing the similarity of semantically similar voxels (i.e., human joints), and joint-to-non-joint contrast for ensuring discrimination from others (e.g., occlusions and background). Qualitative and quantitative analyses demonstrate that our method outperforms state-of-the-art competitors on both occlusion-specific and standard benchmarks, significantly improving the reconstruction of occluded humans"
+   "abstract": "In this study, we focus on the problem of 3D human mesh recovery from a single image under obscured conditions. Most state-of-the-art methods aim to improve 2D alignment technologies, such as spatial averaging and 2D joint sampling. However, they tend to neglect the crucial aspect of 3D alignment by improving 3D representations. Furthermore, recent methods struggle to separate the target human from occlusion or background in crowded scenes as they optimize the 3D space of target human with 3D joint coordinates as local supervision. To address these issues, a desirable method would involve a framework for fusing 2D and 3D features and a strategy for optimizing the 3D space globally. Therefore, this paper presents 3D JOint contrastive learning with TRansformers (JOTR) framework for handling occluded 3D human mesh recovery. Our method includes an encoder-decoder transformer architecture to fuse 2D and 3D representations for achieving 2D$\\&$3D aligned results in a coarse-to-fine manner and a novel 3D joint contrastive learning approach for adding explicitly global supervision for the 3D feature space. The contrastive learning approach includes two contrastive losses: joint-to-joint contrast for enhancing the similarity of semantically similar voxels (i.e., human joints), and joint-to-non-joint contrast for ensuring discrimination from others (e.g., occlusions and background). Qualitative and quantitative analyses demonstrate that our method outperforms state-of-the-art competitors on both occlusion-specific and standard benchmarks, significantly improving the reconstruction of occluded humans",
+   "comment": "Camera Ready Version for ICCV 2023",
+   "submitted_at": "2023-07-31",
+   "updated_at": "2023-08-17",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Learning Human Mesh Recovery in 3D Scenes",
@@ -1010,7 +1024,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "We present a novel method for recovering the absolute pose and shape of a human in a pre-scanned scene given a single image. Unlike previous methods that perform sceneaware mesh optimization, we propose to first estimate absolute position and dense scene contacts with a sparse 3D CNN, and later enhance a pretrained human mesh recovery network by cross-attention with the derived 3D scene cues. Joint learning on images and scene geometry enables our method to reduce the ambiguity caused by depth and occlusion, resulting in more reasonable global postures and contacts. Encoding scene-aware cues in the network also allows the proposed method to be optimization-free, and opens up the opportunity for real-time applications. The experiments show that the proposed network is capable of recovering accurate and physically-plausible meshes by a single forward pass and outperforms state-of-the-art methods in terms of both accuracy and speed"
+   "abstract": "We present a novel method for recovering the absolute pose and shape of a human in a pre-scanned scene given a single image. Unlike previous methods that perform sceneaware mesh optimization, we propose to first estimate absolute position and dense scene contacts with a sparse 3D CNN, and later enhance a pretrained human mesh recovery network by cross-attention with the derived 3D scene cues. Joint learning on images and scene geometry enables our method to reduce the ambiguity caused by depth and occlusion, resulting in more reasonable global postures and contacts. Encoding scene-aware cues in the network also allows the proposed method to be optimization-free, and opens up the opportunity for real-time applications. The experiments show that the proposed network is capable of recovering accurate and physically-plausible meshes by a single forward pass and outperforms state-of-the-art methods in terms of both accuracy and speed",
+   "comment": "Accepted to CVPR 2023. Project page: https://zju3dv.github.io/sahmr/",
+   "submitted_at": "2023-06-06",
+   "updated_at": "2023-06-06",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "TORE: Token Reduction for Efficient Human Mesh Recovery with Transformer",
@@ -1031,7 +1052,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "In this paper, we introduce a set of simple yet effective TOken REduction (TORE) strategies for Transformer-based Human Mesh Recovery from monocular images. Current SOTA performance is achieved by Transformer-based structures. However, they suffer from high model complexity and computation cost caused by redundant tokens. We propose token reduction strategies based on two important aspects, i.e., the 3D geometry structure and 2D image feature, where we hierarchically recover the mesh geometry with priors from body structure and conduct token clustering to pass fewer but more discriminative image feature tokens to the Transformer. Our method massively reduces the number of tokens involved in high-complexity interactions in the Transformer. This leads to a significantly reduced computational cost while still achieving competitive or even higher accuracy in shape recovery. Extensive experiments across a wide range of benchmarks validate the superior effectiveness of the proposed method. We further demonstrate the generalizability of our method on hand mesh recovery. Visit our project page at https://frank-zy-dou.github.io/projects/Tore/index.html"
+   "abstract": "In this paper, we introduce a set of simple yet effective TOken REduction (TORE) strategies for Transformer-based Human Mesh Recovery from monocular images. Current SOTA performance is achieved by Transformer-based structures. However, they suffer from high model complexity and computation cost caused by redundant tokens. We propose token reduction strategies based on two important aspects, i.e., the 3D geometry structure and 2D image feature, where we hierarchically recover the mesh geometry with priors from body structure and conduct token clustering to pass fewer but more discriminative image feature tokens to the Transformer. Our method massively reduces the number of tokens involved in high-complexity interactions in the Transformer. This leads to a significantly reduced computational cost while still achieving competitive or even higher accuracy in shape recovery. Extensive experiments across a wide range of benchmarks validate the superior effectiveness of the proposed method. We further demonstrate the generalizability of our method on hand mesh recovery. Visit our project page at https://frank-zy-dou.github.io/projects/Tore/index.html",
+   "comment": "Accepted to ICCV 2023",
+   "submitted_at": "2022-11-19",
+   "updated_at": "2023-08-10",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "ARTS: Semi-Analytical Regressor using Disentangled Skeletal Representations for Human Mesh Recovery from Videos",
@@ -1166,7 +1194,15 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-10-20",
-   "abstract": "Regression-based methods have shown high efficiency and effectiveness for multi-view human mesh recovery. The key components of a typical regressor lie in the feature extraction of input views and the fusion of multi-view features. In this paper, we present Pixel-aligned Feedback Fusion (PaFF) for accurate yet efficient human mesh recovery from multi-view images. PaFF is an iterative regression framework that performs feature extraction and fusion alternately. At each iteration, PaFF extracts pixel-aligned feedback features from each input view according to the reprojection of the current estimation and fuses them together with respect to each vertex of the downsampled mesh. In this way, our regressor can not only perceive the misalignment status of each view from the feedback features but also correct the mesh parameters more effectively based on the feature fusion on mesh vertices. Additionally, our regressor disentangles the global orientation and translation of the body mesh from the estimation of mesh parameters such that the camera parameters of input views can be better utilized in the regression process. The efficacy of our method is validated in the Human3.6M dataset via comprehensive ablation experiments, where PaFF achieves 33.02 MPJPE and brings significant improvements over the previous best solutions by more than 29%. The project page with code and video results can be found at https://kairobo.github.io/PaFF/"
+   "abstract": "Regression-based methods have shown high efficiency and effectiveness for multi-view human mesh recovery. The key components of a typical regressor lie in the feature extraction of input views and the fusion of multi-view features. In this paper, we present Pixel-aligned Feedback Fusion (PaFF) for accurate yet efficient human mesh recovery from multi-view images. PaFF is an iterative regression framework that performs feature extraction and fusion alternately. At each iteration, PaFF extracts pixel-aligned feedback features from each input view according to the reprojection of the current estimation and fuses them together with respect to each vertex of the downsampled mesh. In this way, our regressor can not only perceive the misalignment status of each view from the feedback features but also correct the mesh parameters more effectively based on the feature fusion on mesh vertices. Additionally, our regressor disentangles the global orientation and translation of the body mesh from the estimation of mesh parameters such that the camera parameters of input views can be better utilized in the regression process. The efficacy of our method is validated in the Human3.6M dataset via comprehensive ablation experiments, where PaFF achieves 33.02 MPJPE and brings significant improvements over the previous best solutions by more than 29%. The project page with code and video results can be found at https://kairobo.github.io/PaFF/",
+   "comment": "Project Page: https://kairobo.github.io/PaFF/",
+   "journal_ref": "Proceedings of the AAAI Conference on Artificial Intelligence, 37(1), 989-997 (2023)",
+   "submitted_at": "2023-01-15",
+   "updated_at": "2023-01-15",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "3D Human Mesh Recovery with Learned Gradient",
@@ -2047,7 +2083,14 @@
    "source": "s2",
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-09",
-   "abstract": "Expressive human pose and shape estimation (EHPS) unifies body, hands, and face motion capture with numerous applications. Despite encouraging progress, current state-of-the-art methods still depend largely on a confined set of training datasets. In this work, we investigate scaling up EHPS towards the first generalist foundation model (dubbed SMPLer-X), with up to ViT-Huge as the backbone and training with up to 4.5M instances from diverse data sources. With big data and the large model, SMPLer-X exhibits strong performance across diverse test benchmarks and excellent transferability to even unseen environments. 1) For the data scaling, we perform a systematic investigation on 32 EHPS datasets, including a wide range of scenarios that a model trained on any single dataset cannot handle. More importantly, capitalizing on insights obtained from the extensive benchmarking process, we optimize our training scheme and select datasets that lead to a significant leap in EHPS capabilities. 2) For the model scaling, we take advantage of vision transformers to study the scaling law of model sizes in EHPS. Moreover, our finetuning strategy turn SMPLer-X into specialist models, allowing them to achieve further performance boosts. Notably, our foundation model SMPLer-X consistently delivers state-of-the-art results on seven benchmarks such as AGORA (107.2 mm NMVE), UBody (57.4 mm PVE), EgoBody (63.6 mm PVE), and EHF (62.3 mm PVE without finetuning). Homepage: https://caizhongang.github.io/projects/SMPLer-X/"
+   "abstract": "Expressive human pose and shape estimation (EHPS) unifies body, hands, and face motion capture with numerous applications. Despite encouraging progress, current state-of-the-art methods still depend largely on a confined set of training datasets. In this work, we investigate scaling up EHPS towards the first generalist foundation model (dubbed SMPLer-X), with up to ViT-Huge as the backbone and training with up to 4.5M instances from diverse data sources. With big data and the large model, SMPLer-X exhibits strong performance across diverse test benchmarks and excellent transferability to even unseen environments. 1) For the data scaling, we perform a systematic investigation on 32 EHPS datasets, including a wide range of scenarios that a model trained on any single dataset cannot handle. More importantly, capitalizing on insights obtained from the extensive benchmarking process, we optimize our training scheme and select datasets that lead to a significant leap in EHPS capabilities. 2) For the model scaling, we take advantage of vision transformers to study the scaling law of model sizes in EHPS. Moreover, our finetuning strategy turn SMPLer-X into specialist models, allowing them to achieve further performance boosts. Notably, our foundation model SMPLer-X consistently delivers state-of-the-art results on seven benchmarks such as AGORA (107.2 mm NMVE), UBody (57.4 mm PVE), EgoBody (63.6 mm PVE), and EHF (62.3 mm PVE without finetuning). Homepage: https://caizhongang.github.io/projects/SMPLer-X/",
+   "comment": "Homepage: https://caizhongang.github.io/projects/SMPLer-X/",
+   "submitted_at": "2023-09-29",
+   "updated_at": "2024-07-28",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "HybrIK: A Hybrid Analytical-Neural Inverse Kinematics Solution for 3D Human Pose and Shape Estimation",
@@ -2066,7 +2109,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-11-09",
-   "abstract": "Model-based 3D pose and shape estimation methods reconstruct a full 3D mesh for the human body by estimating several parameters. However, learning the abstract parameters is a highly non-linear process and suffers from image-model misalignment, leading to mediocre model performance. In contrast, 3D keypoint estimation methods combine deep CNN network with the volumetric representation to achieve pixel-level localization accuracy but may predict unrealistic body structure. In this paper, we address the above issues by bridging the gap between body mesh estimation and 3D keypoint estimation. We propose a novel hybrid inverse kinematics solution (HybrIK). HybrIK directly transforms accurate 3D joints to relative body-part rotations for 3D body mesh reconstruction, via the twist-and-swing decomposition. The swing rotation is analytically solved with 3D joints, and the twist rotation is derived from the visual cues through the neural network. We show that HybrIK preserves both the accuracy of 3D pose and the realistic body structure of the parametric human model, leading to a pixel-aligned 3D body mesh and a more accurate 3D pose than the pure 3D keypoint estimation methods. Without bells and whistles, the proposed method surpasses the state-of-the-art methods by a large margin on various 3D human pose and shape benchmarks. As an illustrative example, HybrIK outperforms all the previous methods by 13.2 mm MPJPE and 21.9 mm PVE on 3DPW dataset. Our code is available at https://github.com/Jeff-sjtu/HybrIK"
+   "abstract": "Model-based 3D pose and shape estimation methods reconstruct a full 3D mesh for the human body by estimating several parameters. However, learning the abstract parameters is a highly non-linear process and suffers from image-model misalignment, leading to mediocre model performance. In contrast, 3D keypoint estimation methods combine deep CNN network with the volumetric representation to achieve pixel-level localization accuracy but may predict unrealistic body structure. In this paper, we address the above issues by bridging the gap between body mesh estimation and 3D keypoint estimation. We propose a novel hybrid inverse kinematics solution (HybrIK). HybrIK directly transforms accurate 3D joints to relative body-part rotations for 3D body mesh reconstruction, via the twist-and-swing decomposition. The swing rotation is analytically solved with 3D joints, and the twist rotation is derived from the visual cues through the neural network. We show that HybrIK preserves both the accuracy of 3D pose and the realistic body structure of the parametric human model, leading to a pixel-aligned 3D body mesh and a more accurate 3D pose than the pure 3D keypoint estimation methods. Without bells and whistles, the proposed method surpasses the state-of-the-art methods by a large margin on various 3D human pose and shape benchmarks. As an illustrative example, HybrIK outperforms all the previous methods by 13.2 mm MPJPE and 21.9 mm PVE on 3DPW dataset. Our code is available at https://github.com/Jeff-sjtu/HybrIK",
+   "comment": "CVPR 2021",
+   "submitted_at": "2020-11-30",
+   "updated_at": "2022-04-27",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "AiOS: All-in-One-Stage Expressive Human Pose and Shape Estimation",
@@ -2097,7 +2147,8 @@
    "sources": [
     "arxiv",
     "s2"
-   ]
+   ],
+   "doi": "10.1109/CVPR52733.2024.00180"
   },
   {
    "title": "Neural Body Fitting: Unifying Deep Learning and Model Based Human Pose and Shape Estimation",
@@ -2135,7 +2186,14 @@
    "source": "s2",
    "category": "Motion & Temporal Recovery",
    "added": "2026-11-09",
-   "abstract": "Learning to capture human motion is essential to 3D human pose and shape estimation from monocular video. However, the existing methods mainly rely on recurrent or convolutional operation to model such temporal information, which limits the ability to capture non-local context relations of human motion. To address this problem, we propose a motion pose and shape network (MPS-Net) to effectively capture humans in motion to estimate accurate and temporally coherent 3D human pose and shape from a video. Specifically, we first propose a motion continuity attention (MoCA) module that leverages visual cues observed from human motion to adaptively recalibrate the range that needs attention in the sequence to better capture the motion continuity dependencies. Then, we develop a hierarchical attentive feature integration (HAFI) module to effectively combine adjacent past and future feature representations to strengthen temporal correlation and refine the feature representation of the current frame. By coupling the MoCA and HAFI modules, the proposed MPS-Net excels in estimating 3D human pose and shape in the video. Though conceptually simple, our MPS-Net not only outperforms the state-of-the-art methods on the 3DPW, MPI-INF-3DHP, and Human3.6M benchmark datasets, but also uses fewer network parameters. The video demos can be found at https://mps-net.github.io/MPS-Net/"
+   "abstract": "Learning to capture human motion is essential to 3D human pose and shape estimation from monocular video. However, the existing methods mainly rely on recurrent or convolutional operation to model such temporal information, which limits the ability to capture non-local context relations of human motion. To address this problem, we propose a motion pose and shape network (MPS-Net) to effectively capture humans in motion to estimate accurate and temporally coherent 3D human pose and shape from a video. Specifically, we first propose a motion continuity attention (MoCA) module that leverages visual cues observed from human motion to adaptively recalibrate the range that needs attention in the sequence to better capture the motion continuity dependencies. Then, we develop a hierarchical attentive feature integration (HAFI) module to effectively combine adjacent past and future feature representations to strengthen temporal correlation and refine the feature representation of the current frame. By coupling the MoCA and HAFI modules, the proposed MPS-Net excels in estimating 3D human pose and shape in the video. Though conceptually simple, our MPS-Net not only outperforms the state-of-the-art methods on the 3DPW, MPI-INF-3DHP, and Human3.6M benchmark datasets, but also uses fewer network parameters. The video demos can be found at https://mps-net.github.io/MPS-Net/",
+   "comment": "Accepted by CVPR 2022",
+   "submitted_at": "2022-03-16",
+   "updated_at": "2022-03-16",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "LiveHPS: LiDAR-Based Scene-Level Human Pose and Shape Estimation in Free Environment",
@@ -2263,7 +2321,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-11-09",
-   "abstract": "Event camera is an emerging imaging sensor for capturing dynamics of moving objects as events, which motivates our work in estimating 3D human pose and shape from the event signals. Events, on the other hand, have their unique challenges: rather than capturing static body postures, the event signals are best at capturing local motions. This leads us to propose a two-stage deep learning approach, called EventHPE. The first-stage, FlowNet, is trained by unsupervised learning to infer optical flow from events. Both events and optical flow are closely related to human body dynamics, which are fed as input to the ShapeNet in the second stage, to estimate 3D human shapes. To mitigate the discrepancy between image-based flow (optical flow) and shape-based flow (vertices movement of human body shape), a novel flow coherence loss is introduced by exploiting the fact that both flows are originated from the identical human motion. An in-house event-based 3D human dataset is curated that comes with 3D pose and shape annotations, which is by far the largest one to our knowledge. Empirical evaluations on DHP19 dataset and our in-house dataset demonstrate the effectiveness of our approach"
+   "abstract": "Event camera is an emerging imaging sensor for capturing dynamics of moving objects as events, which motivates our work in estimating 3D human pose and shape from the event signals. Events, on the other hand, have their unique challenges: rather than capturing static body postures, the event signals are best at capturing local motions. This leads us to propose a two-stage deep learning approach, called EventHPE. The first-stage, FlowNet, is trained by unsupervised learning to infer optical flow from events. Both events and optical flow are closely related to human body dynamics, which are fed as input to the ShapeNet in the second stage, to estimate 3D human shapes. To mitigate the discrepancy between image-based flow (optical flow) and shape-based flow (vertices movement of human body shape), a novel flow coherence loss is introduced by exploiting the fact that both flows are originated from the identical human motion. An in-house event-based 3D human dataset is curated that comes with 3D pose and shape annotations, which is by far the largest one to our knowledge. Empirical evaluations on DHP19 dataset and our in-house dataset demonstrate the effectiveness of our approach",
+   "comment": "ICCV 2021",
+   "submitted_at": "2021-08-15",
+   "updated_at": "2021-08-15",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "3D Human Pose and Shape Estimation from LiDAR Point Clouds: A Review",
@@ -2309,7 +2374,14 @@
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-11-09",
-   "abstract": "People spend a substantial part of their lives at rest in bed. 3D human pose and shape estimation for this activity would have numerous beneficial applications, yet line-of-sight perception is complicated by occlusion from bedding. Pressure sensing mats are a promising alternative, but training data is challenging to collect at scale. We describe a physics-based method that simulates human bodies at rest in a bed with a pressure sensing mat, and present PressurePose, a synthetic dataset with 206K pressure images with 3D human poses and shapes. We also present PressureNet, a deep learning model that estimates human pose and shape given a pressure image and gender. PressureNet incorporates a pressure map reconstruction (PMR) network that models pressure image generation to promote consistency between estimated 3D body models and pressure image input. In our evaluations, PressureNet performed well with real data from participants in diverse poses, even though it had only been trained with synthetic data. When we ablated the PMR network, performance dropped substantially"
+   "abstract": "People spend a substantial part of their lives at rest in bed. 3D human pose and shape estimation for this activity would have numerous beneficial applications, yet line-of-sight perception is complicated by occlusion from bedding. Pressure sensing mats are a promising alternative, but training data is challenging to collect at scale. We describe a physics-based method that simulates human bodies at rest in a bed with a pressure sensing mat, and present PressurePose, a synthetic dataset with 206K pressure images with 3D human poses and shapes. We also present PressureNet, a deep learning model that estimates human pose and shape given a pressure image and gender. PressureNet incorporates a pressure map reconstruction (PMR) network that models pressure image generation to promote consistency between estimated 3D body models and pressure image input. In our evaluations, PressureNet performed well with real data from participants in diverse poses, even though it had only been trained with synthetic data. When we ablated the PMR network, performance dropped substantially",
+   "comment": "18 pages, 18 figures, 5 tables. Accepted for oral presentation at CVPR 2020",
+   "submitted_at": "2020-04-02",
+   "updated_at": "2020-04-02",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "CoEvoer: Collaborative Evolution Transformer for Upper-Body Expressive Human Pose and Shape Estimation",
@@ -2344,7 +2416,15 @@
    "arxiv_id": "1607.08128",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "We describe the first method to automatically estimate the 3D pose of the human body as well as its 3D shape from a single unconstrained image. We estimate a full 3D mesh and show that 2D joints alone carry a surprising amount of information about body shape. The problem is challenging because of the complexity of the human body, articulation, occlusion, clothing, lighting, and the inherent ambiguity in inferring 3D from 2D. To solve this, we first use a recently published CNN-based method, DeepCut, to predict (bottom-up) the 2D body joint locations. We then fit (top-down) a recently published statistical body shape model, called SMPL, to the 2D joints. We do so by minimizing an objective function that penalizes the error between the projected 3D model joints and detected 2D joints. Because SMPL captures correlations in human shape across the population, we are able to robustly fit it to very little data. We further leverage the 3D model to prevent solutions that cause interpenetration. We evaluate our method, SMPLify, on the Leeds Sports, HumanEva, and Human3.6M datasets, showing superior pose accuracy with respect to the state of the art",
+   "comment": "To appear in ECCV 2016",
+   "submitted_at": "2016-07-27",
+   "updated_at": "2016-07-27",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "UNSPAT: Uncertainty-Guided SpatioTemporal Transformer for 3D Human Pose and Shape Estimation on Videos",
@@ -2425,7 +2505,15 @@
    "arxiv_id": "2302.01058",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "This paper presents an inverse kinematic optimization layer (IKOL) for 3D human pose and shape estimation that leverages the strength of both optimization- and regression-based methods within an end-to-end framework. IKOL involves a nonconvex optimization that establishes an implicit mapping from an image's 3D keypoints and body shapes to the relative body-part rotations. The 3D keypoints and the body shapes are the inputs and the relative body-part rotations are the solutions. However, this procedure is implicit and hard to make differentiable. So, to overcome this issue, we designed a Gauss-Newton differentiation (GN-Diff) procedure to differentiate IKOL. GN-Diff iteratively linearizes the nonconvex objective function to obtain Gauss-Newton directions with closed form solutions. Then, an automatic differentiation procedure is directly applied to generate a Jacobian matrix for end-to-end training. Notably, the GN-Diff procedure works fast because it does not rely on a time-consuming implicit differentiation procedure. The twist rotation and shape parameters are learned from the neural networks and, as a result, IKOL has a much lower computational overhead than most existing optimization-based methods. Additionally, compared to existing regression-based methods, IKOL provides a more accurate mesh-image correspondence. This is because it iteratively reduces the distance between the keypoints and also enhances the reliability of the pose structures. Extensive experiments demonstrate the superiority of our proposed framework over a wide range of 3D human pose and shape estimation methods",
+   "comment": "Accepted by AAAI 2023",
+   "submitted_at": "2023-02-02",
+   "updated_at": "2023-02-12",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Towards Robust and Expressive Whole-body Human Pose and Shape Estimation",
@@ -2444,7 +2532,14 @@
    "arxiv_id": "2312.08730",
    "source": "s2",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "Whole-body pose and shape estimation aims to jointly predict different behaviors (e.g., pose, hand gesture, facial expression) of the entire human body from a monocular image. Existing methods often exhibit degraded performance under the complexity of in-the-wild scenarios. We argue that the accuracy and reliability of these models are significantly affected by the quality of the predicted \\textit{bounding box}, e.g., the scale and alignment of body parts. The natural discrepancy between the ideal bounding box annotations and model detection results is particularly detrimental to the performance of whole-body pose and shape estimation. In this paper, we propose a novel framework to enhance the robustness of whole-body pose and shape estimation. Our framework incorporates three new modules to address the above challenges from three perspectives: \\textbf{1) Localization Module} enhances the model's awareness of the subject's location and semantics within the image space. \\textbf{2) Contrastive Feature Extraction Module} encourages the model to be invariant to robust augmentations by incorporating contrastive loss with dedicated positive samples. \\textbf{3) Pixel Alignment Module} ensures the reprojected mesh from the predicted camera and body model parameters are accurate and pixel-aligned. We perform comprehensive experiments to demonstrate the effectiveness of our proposed framework on body, hands, face and whole-body benchmarks. Codebase is available at \\url{https://github.com/robosmplx/robosmplx}",
+   "submitted_at": "2023-12-14",
+   "updated_at": "2023-12-14",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "PoseExaminer: Automated Testing of Out-of-Distribution Robustness in Human Pose and Shape Estimation",
@@ -2459,7 +2554,18 @@
    "arxiv_id": "2303.07337",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "Human pose and shape (HPS) estimation methods achieve remarkable results. However, current HPS benchmarks are mostly designed to test models in scenarios that are similar to the training data. This can lead to critical situations in real-world applications when the observed data differs significantly from the training data and hence is out-of-distribution (OOD). It is therefore important to test and improve the OOD robustness of HPS methods. To address this fundamental problem, we develop a simulator that can be controlled in a fine-grained manner using interpretable parameters to explore the manifold of images of human pose, e.g. by varying poses, shapes, and clothes. We introduce a learning-based testing method, termed PoseExaminer, that automatically diagnoses HPS algorithms by searching over the parameter space of human pose images to find the failure modes. Our strategy for exploring this high-dimensional parameter space is a multi-agent reinforcement learning system, in which the agents collaborate to explore different parts of the parameter space. We show that our PoseExaminer discovers a variety of limitations in current state-of-the-art models that are relevant in real-world scenarios but are missed by current benchmarks. For example, it finds large regions of realistic human poses that are not predicted correctly, as well as reduced performance for humans with skinny and corpulent body shapes. In addition, we show that fine-tuning HPS methods by exploiting the failure modes found by PoseExaminer improve their robustness and even their performance on standard benchmarks by a significant margin. The code are available for research purposes",
+   "comment": "Accepted to CVPR 2023; Code: https://github.com/qihao067/PoseExaminer",
+   "submitted_at": "2023-03-13",
+   "updated_at": "2023-03-30",
+   "sources": [
+    "arxiv",
+    "s2"
+   ],
+   "code_url": "https://github.com/qihao067/PoseExaminer",
+   "code_status": "repository",
+   "code_checked": "2026-12-15"
   },
   {
    "title": "Capturing the motion of every joint: 3D human pose and shape estimation with independent tokens",
@@ -2477,7 +2583,18 @@
    "arxiv_id": "2303.00298",
    "source": "s2",
    "category": "Motion & Temporal Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "In this paper we present a novel method to estimate 3D human pose and shape from monocular videos. This task requires directly recovering pixel-alignment 3D human pose and body shape from monocular images or videos, which is challenging due to its inherent ambiguity. To improve precision, existing methods highly rely on the initialized mean pose and shape as prior estimates and parameter regression with an iterative error feedback manner. In addition, video-based approaches model the overall change over the image-level features to temporally enhance the single-frame feature, but fail to capture the rotational motion at the joint level, and cannot guarantee local temporal consistency. To address these issues, we propose a novel Transformer-based model with a design of independent tokens. First, we introduce three types of tokens independent of the image feature: \\textit{joint rotation tokens, shape token, and camera token}. By progressively interacting with image features through Transformer layers, these tokens learn to encode the prior knowledge of human 3D joint rotations, body shape, and position information from large-scale data, and are updated to estimate SMPL parameters conditioned on a given image. Second, benefiting from the proposed token-based representation, we further use a temporal model to focus on capturing the rotational temporal information of each joint, which is empirically conducive to preventing large jitters in local parts. Despite being conceptually simple, the proposed method attains superior performances on the 3DPW and Human3.6M datasets. Using ResNet-50 and Transformer architectures, it obtains 42.0 mm error on the PA-MPJPE metric of the challenging 3DPW, outperforming state-of-the-art counterparts by a large margin. Code will be publicly available at https://github.com/yangsenius/INT_HMR_Model",
+   "comment": "17 pages, 12 figures. ICLR 2023 (spotlight)",
+   "submitted_at": "2023-03-01",
+   "updated_at": "2023-03-01",
+   "sources": [
+    "arxiv",
+    "s2"
+   ],
+   "code_url": "https://github.com/yangsenius/INT_HMR_Model",
+   "code_status": "repository",
+   "code_checked": "2026-12-15"
   },
   {
    "title": "PointHPS: Cascaded 3D Human Pose and Shape Estimation from Point Clouds",
@@ -2499,7 +2616,14 @@
    "arxiv_id": "2308.14492",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "Human pose and shape estimation (HPS) has attracted increasing attention in recent years. While most existing studies focus on HPS from 2D images or videos with inherent depth ambiguity, there are surging need to investigate HPS from 3D point clouds as depth sensors have been frequently employed in commercial devices. However, real-world sensory 3D points are usually noisy and incomplete, and also human bodies could have different poses of high diversity. To tackle these challenges, we propose a principled framework, PointHPS, for accurate 3D HPS from point clouds captured in real-world settings, which iteratively refines point features through a cascaded architecture. Specifically, each stage of PointHPS performs a series of downsampling and upsampling operations to extract and collate both local and global cues, which are further enhanced by two novel modules: 1) Cross-stage Feature Fusion (CFF) for multi-scale feature propagation that allows information to flow effectively through the stages, and 2) Intermediate Feature Enhancement (IFE) for body-aware feature aggregation that improves feature quality after each stage. To facilitate a comprehensive study under various scenarios, we conduct our experiments on two large-scale benchmarks, comprising i) a dataset that features diverse subjects and actions captured by real commercial sensors in a laboratory environment, and ii) controlled synthetic data generated with realistic considerations such as clothed humans in crowded outdoor scenes. Extensive experiments demonstrate that PointHPS, with its powerful point feature extraction and processing scheme, outperforms State-of-the-Art methods by significant margins across the board. Homepage: https://caizhongang.github.io/projects/PointHPS/",
+   "submitted_at": "2023-08-28",
+   "updated_at": "2023-08-28",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Dense depth alignment for human pose and shape estimation",
@@ -2532,7 +2656,17 @@
    "arxiv_id": "2201.08093",
    "source": "s2",
    "category": "Full-Body Human Mesh Recovery",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "abstract": "In this letter, we present a novel markerless 3D human motion capture (MoCap) system for unstructured, outdoor environments that uses a team of autonomous unmanned aerial vehicles (UAVs) with on-board RGB cameras and computation. Existing methods are limited by calibrated cameras and off-line processing. Thus, we present the first method (AirPose) to estimate human pose and shape using images captured by multiple extrinsically uncalibrated flying cameras. AirPose itself calibrates the cameras relative to the person instead of relying on any pre-calibration. It uses distributed neural networks running on each UAV that communicate viewpoint-independent information with each other about the person (i.e., their 3D shape and articulated pose). The person's shape and pose are parameterized using the SMPL-X body model, resulting in a compact representation, that minimizes communication between the UAVs. The network is trained using synthetic images of realistic virtual environments, and fine-tuned on a small set of real images. We also introduce an optimization-based post-processing method (AirPose$^{+}$) for offline applications that require higher MoCap quality. We make our method's code and data available for research at https://github.com/robot-perception-group/AirPose. A video describing the approach and results is available at https://youtu.be/xLYe1TNHsfs",
+   "submitted_at": "2022-01-20",
+   "updated_at": "2022-02-15",
+   "sources": [
+    "arxiv",
+    "s2"
+   ],
+   "code_url": "https://github.com/robot-perception-group/AirPose",
+   "code_status": "repository",
+   "code_checked": "2026-12-15"
   },
   {
    "title": "Selective sampling and temporal positional encoding for monocular video-based 3D human pose and shape estimation",
@@ -2734,7 +2868,11 @@
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-23",
    "submitted_at": "2026-11-19",
-   "updated_at": "2026-11-19"
+   "updated_at": "2026-11-19",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Chatting about Upper-Body Expressive Human Pose and Shape Estimation",
@@ -2826,7 +2964,11 @@
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-23",
    "submitted_at": "2026-05-18",
-   "updated_at": "2026-06-03"
+   "updated_at": "2026-06-03",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "DETRAM: End-to-end DEtection, Tracking and Recovery of HumAn Meshes",
@@ -2914,7 +3056,7 @@
     "Mariko Isogawa"
    ],
    "year": 2026,
-   "venue": "arXiv",
+   "venue": "IEEE Access",
    "url": "https://arxiv.org/abs/2609.17189",
    "arxiv_id": "2609.17189",
    "abstract": "3D hand mesh reconstruction is a challenging yet essential task for downstream applications, including human-robot interaction and AR/VR. Although conventional cameras have been widely adopted for this task, methods that rely on them struggle in low-light environments and under severe motion blur. To address these limitations, event-based cameras have recently attracted attention for their high dynamic range and high temporal resolution. However, applying event cameras to egocentric hand reconstruction remains challenging because camera wearer's motion produces dense background events that obscure hand-specific signals. Although the first egocentric event-based approach mitigates this issue using hand segmentation, its binary hand mask does not distinguish between left and right hands. As a result, the model lacks instance-level hand information and predicts both hands even when only one or neither hand is present. This limitation leads to incorrect inter-hand relationships and degraded reconstruction accuracy. In this paper, we propose EventEgoHands++, a framework for event-based 3D hand mesh reconstruction from an egocentric viewpoint. The proposed method incorporates a Hand Detector that estimates instance-level bounding boxes and masks for both the left and right hands. Moreover, we introduce Adaptive Attention, which dynamically gates the attention based on these detection results to accurately learn the spatial relationship and mutual interactions between the hands. To train and evaluate our framework, we extend the synthetic N-HOT3D dataset and newly construct EEH-R, the largest real-world event-based egocentric hand dataset to date, comprising approximately 1M annotated frames captured in environments including low-light conditions. Extensive experiments on both synthetic and real datasets demonstrate that our method consistently outperforms the baselines",
@@ -2924,7 +3066,12 @@
    "category": "Datasets & Benchmarks",
    "added": "2026-11-23",
    "submitted_at": "2026-09-15",
-   "updated_at": "2026-09-15"
+   "updated_at": "2026-09-15",
+   "doi": "10.1109/ACCESS.2026.3735008",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "FactorizedHMR: A Hybrid Framework for Video Human Mesh Recovery",
@@ -2956,7 +3103,7 @@
     "Didier Stricker"
    ],
    "year": 2026,
-   "venue": "arXiv",
+   "venue": "International Conference on Computer Vision Theory and Applications",
    "url": "https://arxiv.org/abs/2603.16444",
    "arxiv_id": "2603.16444",
    "abstract": "Fast and accurate 3D hand reconstruction is essential for real-time applications in VR/AR, human-computer interaction, robotics, and healthcare. Most state-of-the-art methods rely on heavy models, limiting their use on resource-constrained devices like headsets, smartphones, and embedded systems. In this paper, we investigate how the use of lightweight neural networks, combined with Knowledge Distillation, can accelerate complex 3D hand reconstruction models by making them faster and lighter, while maintaining comparable reconstruction accuracy. While our approach is suited for various hand reconstruction frameworks, we focus primarily on boosting the HaMeR model, currently the leading method in terms of reconstruction accuracy. We replace its original ViT-H backbone with lighter alternatives, including MobileNet, MobileViT, ConvNeXt, and ResNet, and evaluate three knowledge distillation strategies: output-level, feature-level, and a hybrid of both. Our experiments show that using lightweight backbones that are only 35% the size of the original achieves 1.5x faster inference speed while preserving similar performance quality with only a minimal accuracy difference of 0.4mm. More specifically, we show how output-level distillation notably improves student performance, while feature-level distillation proves more effective for higher-capacity students. Overall, the findings pave the way for efficient real-world applications on low-power devices. The code and models are publicly available under https://github.com/hunainahmedj/Fast-HaMeR",
@@ -2969,7 +3116,12 @@
    "code_status": "repository",
    "code_checked": "2026-11-23",
    "submitted_at": "2026-03-17",
-   "updated_at": "2026-03-17"
+   "updated_at": "2026-03-17",
+   "doi": "10.5220/0014308900004084",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "HGGT: Robust and Flexible 3D Hand Mesh Reconstruction from Uncalibrated Images",
@@ -2994,7 +3146,12 @@
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-23",
    "submitted_at": "2026-03-25",
-   "updated_at": "2026-09-05"
+   "updated_at": "2026-09-05",
+   "doi": "10.48550/arXiv.2603.23997",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "InstantHMR : Real-Time Human Mesh Recovery on Your Phone",
@@ -3292,7 +3449,7 @@
    "url": "https://doi.org/10.1007/s00371-025-04203-1",
    "arxiv_id": null,
    "doi": "10.1007/s00371-025-04203-1",
-   "abstract": "",
+   "abstract": "Despite significant advancements in 3D hand pose estimation, it still faces challenges due to self-occlusion and complex backgrounds. To tackle those issues, we propose a CLIP-based Regressor for Hand Pose Estimation and Mesh Recovery (CLIP-Hand) from a single RGB image. Specifically, we propose an innovative method that combines high-resolution feature aggregation with contrastive language-image pre-trained model (CLIP) to enhance feature representations through language-guided visual prompts. Our approach utilizes a multi-layer Transformer encoder-decoder module to improve the prediction accuracy of hand meshing and joint points. To boost the performance, a predefined 3D joint module and a text dataset are proposed to augment the training data and improve the model’s generalization ability across different scenarios. Extensive experiments on datasets such as FreiHAND, RHD, and Dexter+Object demonstrate the effectiveness of our approach, showing improved performance in terms of accuracy and robustness compared to existing methods. The source code and data will be released once the paper is accepted",
    "source": "s2",
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-11-23"
@@ -3532,7 +3689,7 @@
    "year": 2024,
    "submitted_at": "2024-08-20",
    "updated_at": "2026-07-15",
-   "venue": "arXiv",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
    "url": "https://arxiv.org/abs/2408.10581",
    "arxiv_id": "2408.10581",
    "abstract": "This work introduces a novel and generalizable multi-view Hand Mesh Reconstruction (HMR) model, named POEM, designed for practical use in real-world hand motion capture scenarios. The advances of the POEM model consist of two main aspects. First, concerning the modeling of the problem, we propose embedding a static basis point within the multi-view stereo space. A point represents a natural form of 3D information and serves as an ideal medium for fusing features across different views, given its varied projections across these views. Consequently, our method harnesses a simple yet effective idea: a complex 3D hand mesh can be represented by a set of 3D basis points that 1) are embedded in the multi-view stereo, 2) carry features from the multi-view images, and 3) encompass the hand in it. The second advance lies in the training strategy. We utilize a combination of five large-scale multi-view datasets and employ randomization in the number, order, and poses of the cameras. By processing such a vast amount of data and a diverse array of camera configurations, our model demonstrates notable generalizability in the real-world applications. As a result, POEM presents a highly practical, plug-and-play solution that enables user-friendly, cost-effective multi-view motion capture for both left and right hands. The model and source codes are available at https://github.com/JubSteven/POEM-v2",
@@ -3543,7 +3700,12 @@
    "added": "2026-11-30",
    "code_url": "https://github.com/JubSteven/POEM-v2",
    "code_status": "repository",
-   "code_checked": "2026-11-30"
+   "code_checked": "2026-11-30",
+   "doi": "10.1109/TPAMI.2025.3598089",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "MetricHMSR:Metric Human Mesh and Scene Recovery from Monocular Images",
@@ -3753,7 +3915,11 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Fall Risk and Gait Analysis in Community-Dwelling Older Adults using World-Spaced 3D Human Mesh Recovery",
@@ -3979,7 +4145,7 @@
    "year": 2025,
    "submitted_at": "2025-05-26",
    "updated_at": "2025-12-05",
-   "venue": "arXiv",
+   "venue": "2025 IEEE International Joint Conference on Biometrics (IJCB)",
    "url": "https://arxiv.org/abs/2505.20058",
    "arxiv_id": "2505.20058",
    "abstract": "Monocular 3D hand mesh recovery is challenging due to high degrees of freedom of hands, 2D-to-3D ambiguity and self-occlusion. Most existing methods are either inefficient or less straightforward for predicting the position of 3D mesh vertices. Thus, we propose a new pipeline called Monocular 3D Hand Mesh Recovery (M3DHMR) to directly estimate the positions of hand mesh vertices. M3DHMR provides 2D cues for 3D tasks from a single image and uses a new spiral decoder consist of several Dynamic Spiral Convolution (DSC) Layers and a Region of Interest (ROI) Layer. On the one hand, DSC Layers adaptively adjust the weights based on the vertex positions and extract the vertex features in both spatial and channel dimensions. On the other hand, ROI Layer utilizes the physical information and refines mesh vertices in each predefined hand region separately. Extensive experiments on popular dataset FreiHAND demonstrate that M3DHMR significantly outperforms state-of-the-art real-time methods",
@@ -3987,7 +4153,12 @@
    "journal_ref": "IEEE International Joint Conference on Biometrics (IJCB 2025)",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/IJCB65343.2025.11410699",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Towards Metric-Aware Multi-Person Mesh Recovery by Jointly Optimizing Human Crowd in Camera Space",
@@ -4126,7 +4297,7 @@
    "year": 2024,
    "submitted_at": "2024-05-02",
    "updated_at": "2025-06-13",
-   "venue": "arXiv",
+   "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
    "url": "https://arxiv.org/abs/2405.01066",
    "arxiv_id": "2405.01066",
    "abstract": "Reconstructing the hand mesh from one single RGB image is a challenging task because hands are often occluded by other objects. Most previous works attempt to explore more additional information and adopt attention mechanisms for improving 3D reconstruction performance, while it would increase computational complexity simultaneously. To achieve a performance-reserving architecture with high computational efficiency, in this work, we propose a simple but effective 3D hand mesh reconstruction network (i.e., HandS3C), which is the first time to incorporate state space model into the task of hand mesh reconstruction. In the network, we design a novel state-space spatial-channel attention module that extends the effective receptive field, extracts hand features in the spatial dimension, and enhances regional features of hands in the channel dimension. This helps to reconstruct a complete and detailed hand mesh. Extensive experiments conducted on well-known datasets facing heavy occlusions (such as FREIHAND, DEXYCB, and HO3D) demonstrate that our proposed HandS3C achieves state-of-the-art performance while maintaining a minimal parameters",
@@ -4134,7 +4305,12 @@
    "journal_ref": "ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/ICASSP49660.2025.10887953",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery",
@@ -4174,7 +4350,7 @@
    "year": 2025,
    "submitted_at": "2025-05-25",
    "updated_at": "2025-05-28",
-   "venue": "arXiv",
+   "venue": "International Conference on Information Photonics",
    "url": "https://arxiv.org/abs/2505.19169",
    "arxiv_id": "2505.19169",
    "abstract": "Reconstructing 3D hand mesh is challenging but an important task for human-computer interaction and AR/VR applications. In particular, RGB and/or depth cameras have been widely used in this task. However, methods using these conventional cameras face challenges in low-light environments and during motion blur. Thus, to address these limitations, event cameras have been attracting attention in recent years for their high dynamic range and high temporal resolution. Despite their advantages, event cameras are sensitive to background noise or camera motion, which has limited existing studies to static backgrounds and fixed cameras. In this study, we propose EventEgoHands, a novel method for event-based 3D hand mesh reconstruction in an egocentric view. Our approach introduces a Hand Segmentation Module that extracts hand regions, effectively mitigating the influence of dynamic background events. We evaluated our approach and demonstrated its effectiveness on the N-HOT3D dataset, improving MPJPE by approximately more than 4.5 cm (43%)",
@@ -4182,7 +4358,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.48550/arXiv.2505.19169",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "VM-BHINet:Vision Mamba Bimanual Hand Interaction Network for 3D Interacting Hand Mesh Recovery From a Single RGB Image",
@@ -4196,7 +4377,7 @@
    "year": 2025,
    "submitted_at": "2025-04-20",
    "updated_at": "2025-04-20",
-   "venue": "arXiv",
+   "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
    "url": "https://arxiv.org/abs/2504.14618",
    "arxiv_id": "2504.14618",
    "abstract": "Understanding bimanual hand interactions is essential for realistic 3D pose and shape reconstruction. However, existing methods struggle with occlusions, ambiguous appearances, and computational inefficiencies. To address these challenges, we propose Vision Mamba Bimanual Hand Interaction Network (VM-BHINet), introducing state space models (SSMs) into hand reconstruction to enhance interaction modeling while improving computational efficiency. The core component, Vision Mamba Interaction Feature Extraction Block (VM-IFEBlock), combines SSMs with local and global feature operations, enabling deep understanding of hand interactions. Experiments on the InterHand2.6M dataset show that VM-BHINet reduces Mean per-joint position error (MPJPE) and Mean per-vertex position error (MPVPE) by 2-3%, significantly surpassing state-of-the-art methods",
@@ -4204,7 +4385,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1145/3728308",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "MaskHand: Generative Masked Modeling for Robust Hand Mesh Reconstruction in the Wild",
@@ -4220,7 +4406,7 @@
    "year": 2024,
    "submitted_at": "2024-12-18",
    "updated_at": "2025-03-19",
-   "venue": "arXiv",
+   "venue": "IEEE International Conference on Computer Vision",
    "url": "https://arxiv.org/abs/2412.13393",
    "arxiv_id": "2412.13393",
    "abstract": "Reconstructing a 3D hand mesh from a single RGB image is challenging due to complex articulations, self-occlusions, and depth ambiguities. Traditional discriminative methods, which learn a deterministic mapping from a 2D image to a single 3D mesh, often struggle with the inherent ambiguities in 2D-to-3D mapping. To address this challenge, we propose MaskHand, a novel generative masked model for hand mesh recovery that synthesizes plausible 3D hand meshes by learning and sampling from the probabilistic distribution of the ambiguous 2D-to-3D mapping process. MaskHand consists of two key components: (1) a VQ-MANO, which encodes 3D hand articulations as discrete pose tokens in a latent space, and (2) a Context-Guided Masked Transformer that randomly masks out pose tokens and learns their joint distribution, conditioned on corrupted token sequence, image context, and 2D pose cues. This learned distribution facilitates confidence-guided sampling during inference, producing mesh reconstructions with low uncertainty and high precision. Extensive evaluations on benchmark and real-world datasets demonstrate that MaskHand achieves state-of-the-art accuracy, robustness, and realism in 3D hand mesh reconstruction. Project website: https://m-usamasaleem.github.io/publication/MaskHand/MaskHand.html",
@@ -4228,7 +4414,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/ICCV51701.2025.00784",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "HumanMM: Global Human Motion Recovery from Multi-shot Videos",
@@ -4431,7 +4622,12 @@
    "added": "2026-11-30",
    "code_url": "https://github.com/SmallXieGithub/STMR",
    "code_status": "repository",
-   "code_checked": "2026-11-30"
+   "code_checked": "2026-11-30",
+   "doi": "10.48550/arXiv.2407.05967",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "MLPHand: Real Time Multi-View 3D Hand Mesh Reconstruction via MLP Modeling",
@@ -4455,7 +4651,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.48550/arXiv.2406.16137",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "HHMR: Holistic Hand Mesh Recovery by Enhancing the Multimodal Controllability of Graph Diffusion Models",
@@ -4470,7 +4671,7 @@
    "year": 2024,
    "submitted_at": "2024-06-03",
    "updated_at": "2024-06-03",
-   "venue": "arXiv",
+   "venue": "Computer Vision and Pattern Recognition",
    "url": "https://arxiv.org/abs/2406.01334",
    "arxiv_id": "2406.01334",
    "abstract": "Recent years have witnessed a trend of the deep integration of the generation and reconstruction paradigms. In this paper, we extend the ability of controllable generative models for a more comprehensive hand mesh recovery task: direct hand mesh generation, inpainting, reconstruction, and fitting in a single framework, which we name as Holistic Hand Mesh Recovery (HHMR). Our key observation is that different kinds of hand mesh recovery tasks can be achieved by a single generative model with strong multimodal controllability, and in such a framework, realizing different tasks only requires giving different signals as conditions. To achieve this goal, we propose an all-in-one diffusion framework based on graph convolution and attention mechanisms for holistic hand mesh recovery. In order to achieve strong control generation capability while ensuring the decoupling of multimodal control signals, we map different modalities to a shared feature space and apply cross-scale random masking in both modality and feature levels. In this way, the correlation between different modalities can be fully exploited during the learning of hand priors. Furthermore, we propose Condition-aligned Gradient Guidance to enhance the alignment of the generated model with the control signals, which significantly improves the accuracy of the hand mesh reconstruction and fitting. Experiments show that our novel framework can realize multiple hand mesh recovery tasks simultaneously and outperform the existing methods in different tasks, which provides more possibilities for subsequent downstream applications including gesture recognition, pose generation, mesh editing, and so on",
@@ -4478,7 +4679,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/CVPR52733.2024.00068",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "3D Hand Mesh Recovery from Monocular RGB in Camera Space",
@@ -4498,7 +4704,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.48550/arXiv.2405.07167",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Sparse multi-view hand-object reconstruction for unseen environments",
@@ -4532,7 +4743,7 @@
    "year": 2024,
    "submitted_at": "2024-03-27",
    "updated_at": "2024-03-27",
-   "venue": "arXiv",
+   "venue": "Computer Vision and Pattern Recognition",
    "url": "https://arxiv.org/abs/2403.18575",
    "arxiv_id": "2403.18575",
    "abstract": "Reconstructing 3D hand mesh robustly from a single image is very challenging, due to the lack of diversity in existing real-world datasets. While data synthesis helps relieve the issue, the syn-to-real gap still hinders its usage. In this work, we present HandBooster, a new approach to uplift the data diversity and boost the 3D hand-mesh reconstruction performance by training a conditional generative space on hand-object interactions and purposely sampling the space to synthesize effective data samples. First, we construct versatile content-aware conditions to guide a diffusion model to produce realistic images with diverse hand appearances, poses, views, and backgrounds; favorably, accurate 3D annotations are obtained for free. Then, we design a novel condition creator based on our similarity-aware distribution sampling strategies to deliberately find novel and realistic interaction poses that are distinctive from the training set. Equipped with our method, several baselines can be significantly improved beyond the SOTA on the HO3D and DexYCB benchmarks. Our code will be released on https://github.com/hxwork/HandBooster_Pytorch",
@@ -4543,7 +4754,12 @@
    "added": "2026-11-30",
    "code_url": "https://github.com/hxwork/HandBooster_Pytorch",
    "code_status": "repository",
-   "code_checked": "2026-11-30"
+   "code_checked": "2026-11-30",
+   "doi": "10.1109/CVPR52733.2024.00968",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "Personalized 3D Human Pose and Shape Refinement",
@@ -4579,7 +4795,7 @@
    "year": 2024,
    "submitted_at": "2024-03-12",
    "updated_at": "2024-03-12",
-   "venue": "arXiv",
+   "venue": "Computer Vision and Pattern Recognition",
    "url": "https://arxiv.org/abs/2403.07346",
    "arxiv_id": "2403.07346",
    "abstract": "Reliable hand mesh reconstruction (HMR) from commonly-used color and depth sensors is challenging especially under scenarios with varied illuminations and fast motions. Event camera is a highly promising alternative for its high dynamic range and dense temporal resolution properties, but it lacks key texture appearance for hand mesh reconstruction. In this paper, we propose EvRGBHand -- the first approach for 3D hand mesh reconstruction with an event camera and an RGB camera compensating for each other. By fusing two modalities of data across time, space, and information dimensions,EvRGBHand can tackle overexposure and motion blur issues in RGB-based HMR and foreground scarcity and background overflow issues in event-based HMR. We further propose EvRGBDegrader, which allows our model to generalize effectively in challenging scenes, even when trained solely on standard scenes, thus reducing data acquisition costs. Experiments on real-world data demonstrate that EvRGBHand can effectively solve the challenging issues when using either type of camera alone via retaining the merits of both, and shows the potential of generalization to outdoor scenes and another type of event camera",
@@ -4587,7 +4803,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/CVPR52733.2024.02356",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "A Simple Baseline for Efficient Hand Mesh Reconstruction",
@@ -4602,7 +4823,7 @@
    "year": 2024,
    "submitted_at": "2024-03-04",
    "updated_at": "2024-03-04",
-   "venue": "arXiv",
+   "venue": "Computer Vision and Pattern Recognition",
    "url": "https://arxiv.org/abs/2403.01813",
    "arxiv_id": "2403.01813",
    "abstract": "3D hand pose estimation has found broad application in areas such as gesture recognition and human-machine interaction tasks. As performance improves, the complexity of the systems also increases, which can limit the comparative analysis and practical implementation of these methods. In this paper, we propose a simple yet effective baseline that not only surpasses state-of-the-art (SOTA) methods but also demonstrates computational efficiency. To establish this baseline, we abstract existing work into two components: a token generator and a mesh regressor, and then examine their core structures. A core structure, in this context, is one that fulfills intrinsic functions, brings about significant improvements, and achieves excellent performance without unnecessary complexities. Our proposed approach is decoupled from any modifications to the backbone, making it adaptable to any modern models. Our method outperforms existing solutions, achieving state-of-the-art (SOTA) results across multiple datasets. On the FreiHAND dataset, our approach produced a PA-MPJPE of 5.7mm and a PA-MPVPE of 6.0mm. Similarly, on the Dexycb dataset, we observed a PA-MPJPE of 5.5mm and a PA-MPVPE of 5.0mm. As for performance speed, our method reached up to 33 frames per second (fps) when using HRNet and up to 70 fps when employing FastViT-MA36",
@@ -4610,7 +4831,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.1109/CVPR52733.2024.00136",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "HandGCAT: Occlusion-Robust 3D Hand Mesh Reconstruction from Monocular Images",
@@ -4650,7 +4876,7 @@
    "year": 2024,
    "submitted_at": "2024-02-02",
    "updated_at": "2024-02-02",
-   "venue": "arXiv",
+   "venue": "AAAI Conference on Artificial Intelligence",
    "url": "https://arxiv.org/abs/2402.01389",
    "arxiv_id": "2402.01389",
    "abstract": "Estimating 3D hand mesh from RGB images is a longstanding track, in which occlusion is one of the most challenging problems. Existing attempts towards this task often fail when the occlusion dominates the image space. In this paper, we propose SiMA-Hand, aiming to boost the mesh reconstruction performance by Single-to-Multi-view Adaptation. First, we design a multi-view hand reconstructor to fuse information across multiple views by holistically adopting feature fusion at image, joint, and vertex levels. Then, we introduce a single-view hand reconstructor equipped with SiMA. Though taking only one view as input at inference, the shape and orientation features in the single-view reconstructor can be enriched by learning non-occluded knowledge from the extra views at training, enhancing the reconstruction precision on the occluded regions. We conduct experiments on the Dex-YCB and HanCo benchmarks with challenging object- and self-caused occlusion cases, manifesting that SiMA-Hand consistently achieves superior performance over the state of the arts. Code will be released on https://github.com/JoyboyWang/SiMA-Hand Pytorch",
@@ -4658,7 +4884,12 @@
    "journal_ref": "",
    "source": "arxiv",
    "category": "Hand, Face & Expressive Mesh",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "doi": "10.48550/arXiv.2402.01389",
+   "sources": [
+    "arxiv",
+    "s2"
+   ]
   },
   {
    "title": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
@@ -4818,6 +5049,787 @@
    "source": "arxiv",
    "category": "Full-Body Human Mesh Recovery",
    "added": "2026-12-07"
+  },
+  {
+   "title": "Prime-HOI: Mutual Priming for Template-Guided Metric Hand-Object Reconstruction",
+   "authors": [
+    "Junhao He",
+    "William Li",
+    "Zisu Li",
+    "Yicheng Jiang",
+    "Jiaxu Wang",
+    "Steven Chen",
+    "Min Woo Kim",
+    "Adam Thomas Clare",
+    "Chao Liu"
+   ],
+   "year": 2026,
+   "submitted_at": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.20164",
+   "arxiv_id": "2612.20164",
+   "abstract": "Reconstructing egocentric manipulation in metric 3D is challenging when the physical size of the manipulated object is unknown. While geometric templates provide valuable shape information, their unknown metric scale makes it difficult to recover an object's true size and spatial placement from a single RGB observation. We present Prime-HOI, a unified framework that leverages the interacting hand as a metric reference for reconstructing objects from templates without known physical dimensions. By combining hand-derived metric cues with template-based geometric reasoning, Prime-HOI recovers object scale and placement in a shared metric space. The framework further enables hands and objects to mutually inform their reconstruction, improving hand localization and the consistency of their spatial configurations. This formulation reduces reliance on object-specific size priors and supports scanned, CAD, and generated rigid-object templates. Experiments across egocentric hand object datasets demonstrate strong metric reconstruction performance and promising generalization to previously unseen object instances within represented categories",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "HOI-GPT: Agentic 4D Hand-Object Reconstruction",
+   "authors": [
+    "Dinglong Fang",
+    "Jingcheng Zheng",
+    "Hao Zhu",
+    "Jiemin Fang",
+    "Xiao-Xiao Long"
+   ],
+   "year": 2026,
+   "submitted_at": "2026-12-07",
+   "updated_at": "2026-12-07",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11062",
+   "arxiv_id": "2612.11062",
+   "abstract": "Reconstructing 4D hand-object interactions from monocular video remains challenging due to severe occlusions, motion blur, rapidly changing contact states, and imperfect object geometry. Existing methods often rely on predefined optimization objectives and stable-contact assumptions, making them vulnerable to ambiguous visual observations and highly dynamic interactions. We introduce HOI-GPT, the first agentic framework that places a multimodal agent directly in the loop of 4D hand-object interaction reconstruction. Unlike conventional pipelines that follow fixed optimization procedures, HOI-GPT reformulates reconstruction as an adaptive, feedback-driven process of reasoning, geometric correction, and verification. HOI-GPT integrates visual-geometric reasoning, feedback-driven reconstruction refinement, and phase-adaptive temporal tracking, enabling robust reconstruction even under dynamic contacts and imperfect object geometry. Experiments on DexYCB, HO3D-v3, and challenging in-the-wild videos demonstrate improved contact consistency and robustness to imperfect object geometry and highly dynamic manipulations",
+   "comment": "12 pages, 5 figures, 3 tables",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "SMPLiketch: Multi-scale Feature Learning for Robust 3D Human Mesh Recovery from Monocular Sketches",
+   "authors": [
+    "Cheng Chen",
+    "Zhi-Neng Zhang",
+    "Junkun Jiang",
+    "Bao-Quan Zhao",
+    "Fei Wang",
+    "Xiao-Nan Luo"
+   ],
+   "year": 2026,
+   "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "url": "https://doi.org/10.1145/3767308.3835673",
+   "arxiv_id": null,
+   "doi": "10.1145/3767308.3835673",
+   "abstract": "3D human mesh recovery from monocular sketches remains challenging due to inherent ambiguity and information sparsity in sketch inputs. While deep learning has enabled remarkable progress in 3D reconstruction from natural images, sketches pose unique challenges due to their lack of texture, depth cues, and precise geometric information. To address these challenges, we present SMPLiketch, a novel multi-scale framework that bridges this representational gap through three novel components: 1) a dual-branch encoder leveraging both local sketch features and semantic part segmentation priors, 2) a Multi-scale Context Fusion Module preserving and integrating critical information across different scales through adaptive feature enhancement, and 3) a multi-level decoder progressively recovering detailed 3D human mesh parameters. Our framework employs a two-stage training strategy, first learning from synthetic sketches before adapting to real hand-drawn inputs. Extensive experiments demonstrate that SMPLiketch achieves state-of-the-art performance, reducing Mean Per Joint Position Error by 11.14 mm (9.0%) on synthetic sketches and 14.53 mm (9.4%) on freehand sketches compared to existing methods. Qualitative results showcase our method's robustness across varying sketch styles while maintaining reconstruction fidelity",
+   "source": "s2",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "TextHOI-3D: Text-to-3D Hand-Object Interaction via Discrete Multi-View Generation and Joint Mesh Optimization",
+   "authors": [
+    "Zi-Xiong Hao",
+    "Zhen-Cun Jiang"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "url": "https://arxiv.org/abs/2606.11805",
+   "arxiv_id": "2606.11805",
+   "doi": "10.48550/arXiv.2606.11805",
+   "abstract": "Text-conditioned 3D generation has progressed rapidly for images and isolated objects, but producing a hand-object mesh remains challenging: the output must preserve language semantics, cross-view consistency, object geometry, articulated hand shape, and physically plausible contact. We present TextHOI-3D, a staged framework that uses generated multi-view observations as an explicit interface between text-conditioned visual generation and geometry-aware hand-object recovery. TextHOI-3D learns a compact VQ token space for fixed-camera hand-object observations, predicts multi-view visual tokens from text with a CLIP-conditioned visual autoregressive model, and recovers a unified hand-object mesh through prior initialization, multi-view joint optimization, and anti-penetration refinement. The design separates semantic generation from geometric recovery while keeping both stages connected by a discrete multi-view representation. On HO3D-derived evaluations, the multi-view setting reduces object CD from 17.26 mm to 4.92 mm and penetration volume from 5.3721 cm^3 to 0.2193 cm^3 compared with a single-view counterpart, while improving hand errors and surface F-scores. These results support multi-view visual tokens as an effective intermediate representation for text-driven 3D hand-object mesh creation",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Graph-Based and Multi-Stage Constraints for Hand–Object Reconstruction",
+   "authors": [
+    "Wen-Run Wang",
+    "J. Dang",
+    "Yang-Ping Wang",
+    "Hui Yu"
+   ],
+   "year": 2026,
+   "venue": "Italian National Conference on Sensors",
+   "url": "https://doi.org/10.3390/s26020535",
+   "arxiv_id": null,
+   "doi": "10.3390/s26020535",
+   "abstract": "Reconstructing hand and object shapes from a single view during interaction remains challenging due to severe mutual occlusion and the need for high physical plausibility. To address this, we propose a novel framework for hand–object interaction reconstruction based on holistic, multi-stage collaborative optimization. Unlike methods that process hands and objects independently or apply constraints as late-stage post-processing, our model progressively enforces physical consistency and geometric accuracy throughout the entire reconstruction pipeline. Our network takes an RGB-D image as input. An adaptive feature fusion module first combines color and depth information to improve robustness against sensing uncertainties. We then introduce structural priors for 2D pose estimation and leverage texture cues to refine depth-based 3D pose initialization. Central to our approach is the iterative application of a dense mutual attention mechanism during sparse-to-dense mesh recovery, which dynamically captures interaction dependencies while refining geometry. Finally, we use a Signed Distance Function (SDF) representation explicitly designed for contact surfaces to prevent interpenetration and ensure physically plausible results. Through comprehensive experiments, our method demonstrates significant improvements on the challenging ObMan and DexYCB benchmarks, outperforming state-of-the-art techniques. Specifically, on the ObMan dataset, our approach achieves hand CDh and object CDo metrics of 0.077 cm2 and 0.483 cm2, respectively. Similarly, on the DexYCB dataset, it attains hand CDh and object CDo values of 0.251 cm2 and 1.127 cm2, respectively",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Joint-level Occlusion-Aware Text Prompts for Robust Monocular Hand Mesh Reconstruction",
+   "authors": [
+    "Zhe-Hao Zhang",
+    "F. Ling",
+    "Shao-Dong Li"
+   ],
+   "year": 2026,
+   "venue": "International Conference on Image and Graphics Processing",
+   "url": "https://doi.org/10.1109/ICIGP68997.2026.11619853",
+   "arxiv_id": null,
+   "doi": "10.1109/ICIGP68997.2026.11619853",
+   "abstract": "Monocular RGB based hand mesh reconstruction has achieved promising progress under mild occlusions. How-ever, in real hand and object interaction, joints are frequently occluded by external objects or by the hand itself, leading to missing visual evidence and a substantial performance drop. To address this issue, we propose an occlusion-aware hand mesh reconstruction method leveraging text prompting and image and text fusion. Specifically, we first predict joint level occlusion states and distinguish object induced occlusion from self occlusion. We then convert these discrete occlusion states into structured text prompts using a template based strategy and fuse them with image features in a multimodal network, providing semantic constraints for occluded regions and guiding pose inference. Without requiring a complicated backbone design, our method effectively exploits occlusion semantics and consistently improves the accuracy and stability of monocular hand mesh reconstruction and pose estimation across multiple hand and object interaction datasets, while producing human interpretable occlusion semantic representations",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Topology-aware pairwise distance regularization for multi-view 3D hand mesh reconstruction",
+   "authors": [
+    "Sheng-Jiang Zhang",
+    "Yu Ji",
+    "Zhi-Jie Ren",
+    "Kang Yao",
+    "Hao Li",
+    "Ting Dong",
+    "Ya-Ting Gong",
+    "Wei-Wei Fu"
+   ],
+   "year": 2026,
+   "venue": "Pattern Recognition Letters",
+   "url": "https://doi.org/10.1016/j.patrec.2026.10.015",
+   "arxiv_id": null,
+   "doi": "10.1016/j.patrec.2026.10.015",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Camera-Space hand mesh reconstruction from a monocular image via pseudo stereo perception",
+   "authors": [
+    "Shaoxiang Guo",
+    "Qing Cai",
+    "Wan-Kun Chen",
+    "Jingyi Sun",
+    "Hui Yu",
+    "Jun-Yu Dong"
+   ],
+   "year": 2026,
+   "venue": "Knowledge-Based Systems",
+   "url": "https://doi.org/10.1016/j.knosys.2026.115583",
+   "arxiv_id": null,
+   "doi": "10.1016/j.knosys.2026.115583",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "DiffHand: Conditional diffusion for end-to-end hand mesh reconstruction",
+   "authors": [
+    "Lijun Li",
+    "Li'an Zhuo",
+    "Wenyuan Lai"
+   ],
+   "year": 2026,
+   "venue": "Journal of Visual Communication and Image Representation",
+   "url": "https://doi.org/10.1016/j.jvcir.2026.104778",
+   "arxiv_id": null,
+   "doi": "10.1016/j.jvcir.2026.104778",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "HandFusion: Efficient Cross-Modal Fusion Network For RGB-D Based 3D Hand Mesh Reconstruction",
+   "authors": [
+    "Yi-Bo Bai",
+    "Xiao-Qing Yin",
+    "Xingshen Song",
+    "Li Cheng",
+    "Zheng-Bin Pang",
+    "Jin-Sheng Deng"
+   ],
+   "year": 2026,
+   "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+   "url": "https://doi.org/10.1109/icassp55912.2026.11463643",
+   "arxiv_id": null,
+   "doi": "10.1109/icassp55912.2026.11463643",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "TokenHand: Discrete Token Representation for Efficient Hand Mesh Reconstruction",
+   "authors": [
+    "Xin-Guo He",
+    "Yi-Xin Shen",
+    "Rahul Chaudhari"
+   ],
+   "year": 2026,
+   "venue": "Computer Vision and Pattern Recognition",
+   "url": "https://www.semanticscholar.org/paper/b51b6005209bee63dcb6e17367350918884f755c",
+   "arxiv_id": null,
+   "doi": null,
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Multi-Hypothesis 3D Hand Mesh Recovering from a Single Blurry Image",
+   "authors": [
+    "Yumin Chen",
+    "Rongyu Chen",
+    "Zhong-Qun Zhang",
+    "Yi-Hua Cheng",
+    "Hyung Jin Chang"
+   ],
+   "year": 2025,
+   "venue": "IEEE International Conference on Multimedia and Expo",
+   "url": "https://doi.org/10.1109/ICME59968.2025.11210200",
+   "arxiv_id": null,
+   "doi": "10.1109/ICME59968.2025.11210200",
+   "abstract": "Recovery of 3D hand mesh from blurry hand images is challenging due to the ambiguity. Most existing works attempt to solve this issue by exploiting physical and temporal constraints. However, those works ignore the fact that multiple feasible solutions exist. In this paper, we propose a two-stage Multi-Hypothesis Hand Mesh Recovery network, consisting of a generation and selection model. In the first stage, the generation model explicitly extracts the temporal information with an unfolder. Then, a multi-hypothesis Transformer generates multiple diverse hypotheses with a lightweight hypothesis embedding set. In the second stage, the selection model selects a subset of good-quality hypotheses. We additionally combine the classifying and ranking loss to better align with the target of the selection model. Extensive experiments show that the proposed method produces much more accurate results on blurry images. Source code is available at https://github.com/RandSF/Multi_Hypothesis_BlurHandNet",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15",
+   "code_url": "https://github.com/RandSF/Multi_Hypothesis_BlurHandNet",
+   "code_status": "repository",
+   "code_checked": "2026-12-15"
+  },
+  {
+   "title": "HandBooster+: Boosting 3D Hand-Mesh Reconstruction From Data Synthesis to Progressive Multi-Hypothesis Aggregation",
+   "authors": [
+    "Hao Xu",
+    "Hai-Peng Li",
+    "Yin-Qiao Wang",
+    "Shuai-Cheng Liu",
+    "Chi-Wing Fu"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "url": "https://doi.org/10.1109/TPAMI.2025.3596986",
+   "arxiv_id": null,
+   "doi": "10.1109/TPAMI.2025.3596986",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Interacthand: Robust 3D Hand Mesh Reconstruction via Interaction-Aware Segmentation and Refinement",
+   "authors": [
+    "Yan Wang",
+    "Ming-Wen Shao",
+    "Chao Wang",
+    "Kai Xu",
+    "Xiao-lan Lu"
+   ],
+   "year": 2025,
+   "venue": "The Visual Computer",
+   "url": "https://doi.org/10.1007/s00371-025-04059-5",
+   "arxiv_id": null,
+   "doi": "10.1007/s00371-025-04059-5",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Multi-Scale Large Kernel Attention Network for Single-View 3D Hand Mesh Reconstruction",
+   "authors": [
+    "Yi-Bo Bai",
+    "Jin-Sheng Deng"
+   ],
+   "year": 2025,
+   "venue": "2025 4th International Conference on Robotics, Artificial Intelligence and Intelligent Control (RAIIC)",
+   "url": "https://doi.org/10.1109/RAIIC65850.2025.11170196",
+   "arxiv_id": null,
+   "doi": "10.1109/RAIIC65850.2025.11170196",
+   "abstract": "Single-view 3D hand mesh reconstruction from RGB images is crucial for human-computer interaction. However, severe self-occlusions and hand-object occlusions frequently cause erroneous pose estimation and mesh distortions in reconstructed results. Existing CNN-based methods with fixed receptive fields struggle to adapt to diverse occlusion scenarios, while Transformer-based approaches suffer from invalid similarity computation in self-attention mechanisms due to feature ambiguity within occluded regions, consequently failing to effectively leverage object shape and positional cues for supplementing obscured hand features. To address these challenges, we propose HandMAN, a Multi-Scale Large-Kernel Attention Network for modeling hand-object interactions. Our architecture incorporates three parallel large kernel attention branches that adaptively extract both local hand details and global contextual hand-object interaction features through multi-scale receptive fields. This design preserves fine-grained local information while enabling efficient long-range interaction modeling. Furthermore, we integrate spatial and channel attention mechanisms to refine and enhance aggregated features. Extensive experiments demonstrate HandMAN's superior performance in 3D hand mesh reconstruction under challenging occlusion scenarios",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Coarse-To-Fine Graph Reasoning for 3D Hand Mesh Reconstruction",
+   "authors": [
+    "Dan Fu",
+    "W. Wong",
+    "Lunke Fei",
+    "Ting-Ting Chai",
+    "Yu-Zhu Ji",
+    "Qing-Hua Zhu"
+   ],
+   "year": 2025,
+   "venue": "IEEE International Conference on Multimedia and Expo",
+   "url": "https://doi.org/10.1109/ICME59968.2025.11209021",
+   "arxiv_id": null,
+   "doi": "10.1109/ICME59968.2025.11209021",
+   "abstract": "3D hand mesh reconstruction from 2D images is crucial for various computer visual tasks such as virtual reality and human-computer interaction, while it remains a challenging problem due to changed hand poses and diverse self-/cross-hand occlusions. In this paper, we propose a graph-based reasoning network for 3D hand mesh reconstruction from a single 2D RGB image by recovering the fine-grained 3D hand mesh keypoints in a coarse-to-fine manner. First, we extract the hand-joint-specific features to capture the overall hand structure via a CNN backbone with a linear projection sampling operation. Based on the hand-joint locations, we further progressively learn more hand mesh keypoints to construct the coarse hand shape via hierarchical attention-embedded graph learning layers. Finally, we leverage the 2D shallow semantic features to refine the coarse hand mesh keypoints into fine-grained 3D hand mesh vertices coordinates via cascaded graph learning layer with linear mapping. Experimental results on the widely used hand databases show that our method achieves outstanding performance in both single-hand and two-interactive-hand 3D mesh reconstruction",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "LiteSpiralGCN: Lightweight 3D hand mesh reconstruction via spiral graph convolution",
+   "authors": [
+    "Yite Wang",
+    "Min-Qi Li",
+    "Kai-Bing Zhang",
+    "Xiang-Jian He"
+   ],
+   "year": 2025,
+   "venue": "Applied intelligence (Boston)",
+   "url": "https://doi.org/10.1007/s10489-025-06585-0",
+   "arxiv_id": null,
+   "doi": "10.1007/s10489-025-06585-0",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "HandNet: Occlusion-robust 3D hand mesh reconstruction with prior information",
+   "authors": [
+    "Jia-Wen Li",
+    "Fei Jiang",
+    "Dan-Dan Zhu",
+    "Ai-Min Zhou"
+   ],
+   "year": 2025,
+   "venue": "Knowledge-Based Systems",
+   "url": "https://doi.org/10.1016/j.knosys.2025.114868",
+   "arxiv_id": null,
+   "doi": "10.1016/j.knosys.2025.114868",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Dynamic Spatial-Aware Network for Occlusion Robust 3D Hand Mesh Reconstruction from RGB Images",
+   "authors": [
+    "Yi-Bo Bai",
+    "Xiao-Qing Yin",
+    "Zheng-Bin Pang",
+    "Jin-Sheng Deng"
+   ],
+   "year": 2025,
+   "venue": "Chinese Conference on Pattern Recognition and Computer Vision",
+   "url": "https://doi.org/10.1007/978-981-95-5737-0_11",
+   "arxiv_id": null,
+   "doi": "10.1007/978-981-95-5737-0_11",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "From Coarse to Fine, Easy to Hard: Dual-Progressive 3D Hand Mesh Reconstruction",
+   "authors": [
+    "Yu-Qing Lu",
+    "Zheng-Rong Zuo",
+    "N. Sang"
+   ],
+   "year": 2025,
+   "venue": "Asian Conference on Pattern Recognition",
+   "url": "https://doi.org/10.1007/978-981-95-4395-3_9",
+   "arxiv_id": null,
+   "doi": "10.1007/978-981-95-4395-3_9",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Unsupervised Domain Adaptive Hand Mesh Reconstruction of 2D Images in the Wild",
+   "authors": [
+    "Xinyi Hou",
+    "Huayi Zhou",
+    "Yue Ding",
+    "Hong-Tao Lu"
+   ],
+   "year": 2025,
+   "venue": "International Conference on Artificial Neural Networks",
+   "url": "https://doi.org/10.1007/978-3-032-04546-1_19",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-032-04546-1_19",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Unified Egocentric Dual-Hand Mesh Reconstruction and Action Recognition from Monocular RGB",
+   "authors": [
+    "Kamal",
+    "Abhisek Roy",
+    "Liza Kalita",
+    "Debanga Raj Neog",
+    "M. Bhuyan"
+   ],
+   "year": 2025,
+   "venue": "Pattern Recognition and Machine Intelligence",
+   "url": "https://doi.org/10.1007/978-3-032-18477-1_30",
+   "arxiv_id": null,
+   "doi": "10.1007/978-3-032-18477-1_30",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Unsupervised Domain Adaptation for 3D Hand Mesh Reconstruction via Mask-mesh Consistency",
+   "authors": [
+    "Raeyoung Kang",
+    "Sangjun Noh",
+    "Joosoon Lee",
+    "Dongwoo Nam",
+    "Kyoobin Lee"
+   ],
+   "year": 2025,
+   "venue": "Journal of Institute of Control Robotics and Systems",
+   "url": "https://doi.org/10.5302/j.icros.2025.24.8008",
+   "arxiv_id": null,
+   "doi": "10.5302/j.icros.2025.24.8008",
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "ReJSHand: Efficient Real-Time Hand Pose Estimation and Mesh Reconstruction Using Refined Joint and Skeleton Features",
+   "authors": [
+    "Shan An",
+    "Shipeng Dai",
+    "Mahrukh Ansari",
+    "Yutong Liang",
+    "Min Zeng",
+    "Konstantinos A. Tsintotas",
+    "Changhong Fu",
+    "Hong Zhang"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "url": "https://arxiv.org/abs/2503.05995",
+   "arxiv_id": "2503.05995",
+   "doi": "10.48550/arXiv.2503.05995",
+   "abstract": "Accurate hand pose estimation is vital in robotics, advancing dexterous manipulation in human-computer interaction. Toward this goal, this paper presents ReJSHand (which stands for Refined Joint and Skeleton Features), a cutting-edge network formulated for real-time hand pose estimation and mesh reconstruction. The proposed framework is designed to accurately predict 3D hand gestures under real-time constraints, which is essential for systems that demand agile and responsive hand motion tracking. The network's design prioritizes computational efficiency without compromising accuracy, a prerequisite for instantaneous robotic interactions. Specifically, ReJSHand comprises a 2D keypoint generator, a 3D keypoint generator, an expansion block, and a feature interaction block for meticulously reconstructing 3D hand poses from 2D imagery. In addition, the multi-head self-attention mechanism and a coordinate attention layer enhance feature representation, streamlining the creation of hand mesh vertices through sophisticated feature mapping and linear transformation. Regarding performance, comprehensive evaluations on the FreiHand dataset demonstrate ReJSHand's computational prowess. It achieves a frame rate of 72 frames per second while maintaining a PA-MPJPE (Position-Accurate Mean Per Joint Position Error) of 6.3 mm and a PA-MPVPE (Position-Accurate Mean Per Vertex Position Error) of 6.4 mm. Moreover, our model reaches scores of 0.756 for F@05 and 0.984 for F@15, surpassing modern pipelines and solidifying its position at the forefront of robotic hand pose estimators. To facilitate future studies, we provide our source code at ~\\url{https://github.com/daishipeng/ReJSHand}",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15",
+   "code_url": "https://github.com/daishipeng/ReJSHand",
+   "code_status": "repository",
+   "code_checked": "2026-12-15"
+  },
+  {
+   "title": "Accurate Hand Modeling in Whole-Body Mesh Reconstruction Using Joint-Level Features and Kinematic-Aware Topology",
+   "authors": [
+    "Fubin Guo",
+    "Qi Wang",
+    "Qing-Shan Wang",
+    "Sheng Chen"
+   ],
+   "year": 2025,
+   "venue": "ACM Trans. Multim. Comput. Commun. Appl.",
+   "url": "https://doi.org/10.1145/3743138",
+   "arxiv_id": null,
+   "doi": "10.1145/3743138",
+   "abstract": "Whole-body mesh reconstruction utilizes neural networks to reconstruct the 3D human body, face, and hands, forming a fundamental task in computer vision. It is used to model human action in many practical applications that prioritize upper body action, particularly the hands. However, accurately estimating the 3D mesh parameters of hands in practical applications remains challenging due to severe self-occlusion and high self-similarity in hand action. To address these challenges, the Accurate Hand Modeling in Whole-Body Mesh Reconstruction (AHM-WBMR) is proposed in this article. It mainly consists of two innovative components: the joint-level features progressive matching and refinement and the kinematic features propagation. In the joint-level features progressive matching and refinement, the 3D deformable cross attention and the 3D deformable transformer decoder are proposed to assist in refining hand joint-level features. Further, in the kinematic features propagation, the kinematic-aware topology network is proposed to distinguish and relate different hand joint-level features using three types of kinematic topology structures. We evaluated AHM-WBMR on the UBody and FreiHAND datasets, both of which contain rich hand movements. Compared with the state-of-the-art methods, we achieved improvements of at least 10.2% and 11.1% in hand-related metrics on the two datasets, respectively",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Seeing in 2D, Thinking in 3D: 3D Hand Mesh-Guided Feature Learning for Continuous Fingerspelling",
+   "authors": [
+    "Katerina Papadimitriou",
+    "P. Filntisis",
+    "George Retsinas",
+    "G. Potamianos",
+    "P. Maragos"
+   ],
+   "year": 2025,
+   "venue": "2025 IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+   "url": "https://doi.org/10.1109/ICCVW69036.2025.00695",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCVW69036.2025.00695",
+   "abstract": "Recognizing continuous fingerspelling from monocular RGB video is a highly challenging task due to complex hand articulation, coarticulation effects, and significant intersigner variability. Prior methods use either raw visual features, which lack structural awareness of fine-grained finger dynamics, or parallel RGBpose streams from explicit pose estimation, which add substantial inference-time overhead. In this work, we propose a novel knowledge distillation framework that transfers rich hand articulation knowledge from HAMER, a foundation model for 3D hand mesh/pose reconstruction, into a lightweight, RGB-only fingerspelling recognizer. We extract high-level pose embeddings from HAMER's Transformer head, which encode detailed hand structure, and distill them into a ResNet34-based appearance encoder via a dedicated training objective. Subsequently, the learned pose-aware features are fed into a ID-CNN and BiGRU for temporal modeling, with the full system trained using both connectionist temporal classification (CTC) and a knowledge distillation loss. Notably, our approach does not rely on the teacher model (HAMER) at inference time, thus enabling real-time performance. We evaluate our method on two American sign language (ASL) benchmark-fingerspelling datasets, as well as a studio-quality Greek fingerspelling corpus. Our model achieves state-of-the-art accuracy with over 3x lower inference time than prior methods, offering an effective trade-off between accuracy and efficiency for real-time deployment",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "LGNet: Local‐And‐Global Feature Adaptive Network for Single Image Two‐Hand Reconstruction",
+   "authors": [
+    "Hao Xue",
+    "Mei-Li Wang"
+   ],
+   "year": 2025,
+   "venue": "Comput. Animat. Virtual Worlds",
+   "url": "https://doi.org/10.1002/cav.70021",
+   "arxiv_id": null,
+   "doi": "10.1002/cav.70021",
+   "abstract": "Accurate 3D interacting hand mesh reconstruction from RGB images is crucial for applications such as robotics, augmented reality (AR), and virtual reality (VR). Especially in the field of robotics, accurate interacting hand mesh reconstruction can significantly improve the accuracy and naturalness of human‐robot interaction. This task requires an accurate understanding of complex interactions between two hands and ensuring reasonable alignment of the hand mesh with the image. Recent Transformer‐based methods directly utilize the features of the two hands as input tokens, ignoring the correlation between local and global features of the interacting hands, leading to hand ambiguity, self‐occlusion, and self‐similarity problems. We propose LGNet, Local and Global Feature Adaptive Network, through separating the hand mesh reconstruction process into three stages: A joint stage for predicting hand joints; a mesh stage for predicting a rough hand mesh; and a refine stage for fine‐tuning the mesh‐image alignment using an offset mesh. LGNet enables high‐quality fingertip‐level mesh‐image alignment, effectively models the spatial relationship between two hands, and supports real‐time prediction. Comprehensive quantitative and qualitative evaluations on benchmark datasets reveal that LGNet surpasses existing methods in mesh accuracy and alignment accuracy, while also showcasing robust generalization performance in tests on in‐the‐wild images",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Scalable High-Fidelity 3D Hand Shape Reconstruction via Graph-Image Frequency Mapping and Graph Frequency Decomposition",
+   "authors": [
+    "Tian-Yu Luan",
+    "Yuanhao Zhai",
+    "Jingjing Meng",
+    "Zhong Li",
+    "Zhang Chen",
+    "Yi Xu",
+    "Junsong Yuan"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "url": "https://doi.org/10.1109/TPAMI.2025.3554516",
+   "arxiv_id": null,
+   "doi": "10.1109/TPAMI.2025.3554516",
+   "abstract": "Despite the impressive performance obtained by recent single-image hand modeling techniques, they lack the capability to capture sufficient details of the 3D hand mesh. This deficiency greatly limits their applications when high-fidelity hand modeling is required, e.g., personalized hand modeling. To address this problem, we design a frequency split network to generate 3D hand meshes using different frequency bands in a coarse-to-fine manner. To capture high-frequency personalized details, we transform the 3D mesh into the frequency domain, and proposed a novel frequency decomposition loss to supervise each frequency component. By leveraging such a coarse-to-fine scheme, hand details that correspond to the higher frequency domain can be preserved. In addition, the proposed network is scalable, and can stop the inference at any resolution level to accommodate different hardware with varying computational powers. To feed the scalable frequency network with frequency split image features, we proposed an image-graph ring feature mapping strategy. To train our network with per-vertex supervision, we use a bidirectional registration strategy to generate a topology-fixed ground-truth. To quantitatively evaluate the performance of our method in terms of recovering personalized shape details, we introduce a new evaluation metric named Mean-frequency Signal-to-Noise Ratio (MSNR) to measure the mean signal-to-noise ratio of mesh signal on each frequency component. Extensive experiments demonstrate that our approach generates fine-grained details for high-fidelity 3D hand reconstruction, and our evaluation metric is more effective than traditional metrics for measuring mesh details",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Scene flow based deep network for hand reconstruction using depth images",
+   "authors": [
+    "Adnan Anwer",
+    "J. Malik",
+    "K. Khurshid",
+    "Ahmed Elhayek",
+    "Ramy Battrawy",
+    "Didier Stricker",
+    "Syed Sarib Naveed",
+    "Muhammad Usman Safder"
+   ],
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-025-16821-9",
+   "arxiv_id": null,
+   "doi": "10.1038/s41598-025-16821-9",
+   "abstract": "Accurate 3D hand reconstruction remains a challenging computer vision problem with numerous applications. Existing approaches predominantly focus on single-frame hand reconstruction, thereby neglecting crucial temporal information essential for stable hand tracking. A novel pipeline for 3D hand reconstruction from consecutive multi-view depth images, termed HandFlowNet, is presented in this work. The proposed methodology converts multi-view depth images into a single point cloud, from which temporal information between consecutive frames is deduced through estimated scene flow of hand mesh vertices. The scene flow estimator establishes one-to-one correspondences between point sets from sequential depth frames. This scene flow is subsequently applied as an offset to initially estimated hand mesh vertices from the previous frame to determine the current frame’s hand mesh vertices. These vertices are further refined using a graph convolutional network that incorporates predicted local and global features of the current frame. Through extensive evaluations, HandFlowNet is demonstrated to achieve state-of-the-art performance on public real hand benchmarks including DexYCB and HO3D",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "HTI-Hand: A Hybrid Token Initialization Framework With Relative Encoding and Mask-Guided Priors for 3D Hand Reconstruction",
+   "authors": [
+    "Shufang Zhang",
+    "Ziyang Zhang",
+    "Zi-Yu Meng",
+    "Jia-Zheng Wu",
+    "Shouzheng Wang",
+    "Tao Jiang",
+    "Shan An"
+   ],
+   "year": 2025,
+   "venue": "IEEE transactions on consumer electronics",
+   "url": "https://doi.org/10.1109/TCE.2025.3626474",
+   "arxiv_id": null,
+   "doi": "10.1109/TCE.2025.3626474",
+   "abstract": "Reconstructing 3D hand mesh from monocular image has witnessed remarkable advancements with the advent of transformer-based architectures. However, existing parametric methods tend to exhibit relatively slow and unstable convergence during the training phase. To address this challenge, we introduce different tokens for hand model parameters, which allow semantically independent representations of hand pose and shape. Building on this design, we propose a structured token initialization strategy that incorporates semantic cues into each token type. Specifically, we leverage a lightweight regression network to obtain rough 2D keypoints and encode their relative spatial layout to initialize the pose token with position-aware priors. In parallel, a low-dimensional hand segmentation is predicted under explicit supervision, and its intermediate features are utilized to initialize the shape token with geometry-aware priors, enhancing robustness to occlusion. Finally, these well-initialized tokens are further refined through multi-token attention, where structured interactions across pose and shape token facilitate more accurate and stable mesh reconstruction. Experimental results on the FreiHAND and HO3Dv2 datasets demonstrate that our approach outperforms most mainstream methods in both convergence speed and final accuracy",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "InterHandNet: Enhancing 3D Interacting Hand Mesh Recovery Through Inter-Hand Feature Extraction",
+   "authors": [
+    "Han Bi",
+    "Ge Yu",
+    "Yu He"
+   ],
+   "year": 2024,
+   "venue": "2024 6th International Conference on Electronics and Communication, Network and Computer Technology (ECNCT)",
+   "url": "https://doi.org/10.1109/ECNCT63103.2024.10704418",
+   "arxiv_id": null,
+   "doi": "10.1109/ECNCT63103.2024.10704418",
+   "abstract": "Recovering the 3D geometric shapes of interacting hands from monocular images poses a significant challenge in computer vision, especially when accurate modeling of complex interactions between left and right hands is required. Leveraging advanced hand parametric models MANO and a large-scale motion capture dataset Inter Hand2.6M, we employ deep learning techniques to achieve precise 3D mesh recovery of interacting hands. To effectively extract and integrate interaction features between the hands, we propose a novel network architecture called InterHandNet, where an innovative module named Inter- hand Feature Extraction is proposed. Experimental results demonstrate that our approach significantly enhances model performance in complex interaction scenarios, generating natural and realistic poses and shapes of interacting hands. This research not only holds theoretical and practical significance in fields such as gesture recognition and human-computer interaction but also provides substantial support for advancing virtual reality technologies",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "AHRNET: Attention and Heatmap-Based Regressor for Hand Pose Estimation and Mesh Recovery",
+   "authors": [
+    "Feng Zhou",
+    "Pei Shen",
+    "Ju Dai",
+    "Na Jiang",
+    "Yong Hu",
+    "Yu-Kun Lai",
+    "P. Rosin"
+   ],
+   "year": 2024,
+   "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+   "url": "https://doi.org/10.1109/ICASSP48485.2024.10446600",
+   "arxiv_id": null,
+   "doi": "10.1109/ICASSP48485.2024.10446600",
+   "abstract": "Estimating 3D hand pose and recovering the full hand surface mesh from a single RGB image is a challenging task due to self-occlusions, viewpoint changes, and the complexity of hand articulations. In this paper, we propose a novel framework that combines an attention mechanism with heatmap regression to accurately and efficiently predict 3D joint locations and reconstruct the hand mesh. We adopt a pooling attention module that learns to focus on relevant regions in the input image to extract better features for handling occlusions, while greatly reducing the computational cost. The multi-scale 2D heatmaps provide spatial constraints to guide the 3D vertex predictions. By exploiting the complementary strengths of sparse 2D supervision and dense mesh regression, our method accurately reconstructs hand meshes with realistic details. Extensive experiments on standard benchmarks demonstrate that the proposed method efficiently improves the performance of 3D hand pose estimation and mesh recovery. The reproducible recipes are available at https://github.com/SDiannn/AHRNET-Heatmap",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "IFVONet: Integrating Inter-Frame Variation and Occlusion Awareness for 3D Hand Mesh Reconstruction",
+   "authors": [
+    "Shi-Yao Wu",
+    "John Panneerselvam",
+    "Lu Liu",
+    "R. Raman",
+    "Tian-Jin Huang"
+   ],
+   "year": 2024,
+   "venue": "2024 IEEE Smart World Congress (SWC)",
+   "url": "https://doi.org/10.1109/SWC62898.2024.00120",
+   "arxiv_id": null,
+   "doi": "10.1109/SWC62898.2024.00120",
+   "abstract": "Reconstructing 3D hand meshes from video files is significantly challenging due to objects in the video often occluding the hand during manipulation. These occlusions can greatly reduce the quality of information extracted from the obscured regions and decrease temporal hand coherence over time. Existing approaches focus primarily on global occlusion regions but overlook temporal hand coherence, which limits their performance. Herein, we propose a novel framework called IFVONet, designed to improve 3D hand mesh reconstruction by effectively capturing inter-frame variations and improving the recovery of global occlusions. IFVONet comprises three key components: (1) Pixel-Domain Variation Module for identifying inter-frame variations across adjacent frames, enhancing temporal hand coherence. (2) Enhanced Global Occlusion Recovery Module for integrating hand information into global occlusion representation, thereby improving the accuracy of occlusion feature recovery. (3) Hand Regression Module for dynamically aggregating hand information from inter-frame variations and globally recovered occlusion features into comprehensive hand representations, ultimately leading to enhanced 3D hand reconstruction. Extensive experiments on the HO3D-v2 and HO3D-v3 datasets demonstrate that our proposed IFVONet achieves state-of-the-art performance on both 3D hand mesh reconstruction and pose estimation",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Monocular 3D hand mesh reconstruction based on graph",
+   "authors": [
+    "Shuai Ding"
+   ],
+   "year": 2024,
+   "venue": "Other Conferences",
+   "url": "https://doi.org/10.1117/12.3039228",
+   "arxiv_id": null,
+   "doi": "10.1117/12.3039228",
+   "abstract": "3D hand pose estimation and shape reconstruction have gained considerable attention owing to advancements in deep learning techniques. This task involves estimating hand pose and mesh from images containing hands, with diverse applications across fields such as Augmented Reality (AR) and Virtual Reality (VR). However, accurately estimating and reconstructing complex hand shapes is challenging due to limitations in reconstruction models. To address this challenge, we propose a method that utilizes Graph Convolutional Networks (GCN) to progressively reconstruct 3Dhand meshes, thus improving the algorithm's accuracy and flexibility. This method takes RGB image sequences as input, leveraging the temporal relationships between adjacent frames to estimate 3D pose more accurately from2Dposes. Then, we obtain shallow sparse hand meshes from poses and employ a coarse-to-fine regression strategy to directly regress hand mesh vertices step by step. This approach not only corrects estimation errors in a timely manner, enhancing prediction accuracy, but also reduces the number of vertices regressed simultaneously, lowering hardware computational resource consumption. Our proposed method achieves competitive performance on public hand datasets FreiHAND and HO3D",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "3D Hand Mesh Reconstruction Based on A Monocular RGB Camera",
+   "authors": [
+    "Linkang Ge",
+    "Qing Zhu",
+    "Wenzhe Zhu"
+   ],
+   "year": 2024,
+   "venue": "2024 5th International Conference on Computer Engineering and Intelligent Control (ICCEIC)",
+   "url": "https://doi.org/10.1109/ICCEIC64099.2024.10775583",
+   "arxiv_id": null,
+   "doi": "10.1109/ICCEIC64099.2024.10775583",
+   "abstract": "Estimating the full 3D hand shape and pose from a single RGB image is essential for virtual reality and human-computer interaction applications, but it remains a challenging task. While current hand reconstruction methods have achieved high accuracy, they often come with heavy computational costs, limiting their ability to perform real-time inference. To tackle this issue, we present a novel learning-based network architecture that consists of two key components: (1) a 3D hand joint position detection module that efficiently extracts joint positions from hand images, and (2) an inverse kinematics module that precisely predicts joint rotations in a single feed forward pass. Comprehensive evaluations across several datasets demonstrate that our method generates accurate and realistic 3D hand meshes while outperforming existing methods in 3D hand pose estimation",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Hand Mesh and Object Pose Reconstruction Using Cross Model Autoencoder",
+   "authors": [
+    "Chaitanya Bandi",
+    "Ulrike Thomas"
+   ],
+   "year": 2024,
+   "venue": "VISIGRAPP : VISAPP",
+   "url": "https://doi.org/10.5220/0012370700003660",
+   "arxiv_id": null,
+   "doi": "10.5220/0012370700003660",
+   "abstract": ": Hands and objects severely occlude each other, making it extremely challenging to estimate the hand-object pose during human-robot interactions. In this work, we propose a framework that jointly estimates 3D hand mesh and 6D object pose in real-time. The framework shares the features of a single network with both the hand pose estimation network and the object pose estimation network. Hand pose estimation is a parametric model that regresses the shape and pose parameters of the hand. The object pose estimation network is a cross-model variational autoencoder network for the direct reconstruction of an object’s 6D pose. Our method shows substantial improvement in object pose estimation on two large-scale open-source datasets",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "CAMInterHand: Cooperative Attention for Multi-View Interactive Hand Pose and Mesh Reconstruction",
+   "authors": [
+    "Gu-Wen Han",
+    "Qi Ye",
+    "An-Jun Chen",
+    "Ji-Ming Chen"
+   ],
+   "year": 2024,
+   "venue": "IEEE International Conference on Robotics and Automation",
+   "url": "https://doi.org/10.1109/ICRA57147.2024.10610469",
+   "arxiv_id": null,
+   "doi": "10.1109/ICRA57147.2024.10610469",
+   "abstract": "Interactive hand mesh reconstruction from singleview images poses a significant challenge with the severe occlusion and depth ambiguity inherent in interactive hand gestures. Recent approaches that employ probabilistic models and tokenpruned techniques have shown decent results in multi-view human body reconstruction. Nevertheless, these methods have not fully utilized multi-scale semantic information from multiview images and are not applicable in scenarios involving severe occlusion during dual-hand interactions. Simultaneously, current single-view methods independently reconstruct the left and right hands, which are ineffective in enhancing the interaction between both hands. To address these challenges, we propose CAMInterHand, a cooperative attention-based method for multi-view interactive hand pose and mesh reconstruction. Specifically, CAMInterHand extracts local pyramid features and global vertex features from multi-scale feature maps of multi-view images, enabling the exploration of rich local semantic information and facilitating effective feature alignment. Furthermore, CAMInterHand employs the cooperative attention fusion module to fuse all features from multi-view images, enhancing interactions among vertices of dual hands within global and local contexts. We conduct extensive experiments on the large-scale multi-view dataset InterHand2.6M and CAMInterHand achieves a substantial performance improvement over existing methods for multi-view and single-view interactive hand reconstruction",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "SMR: Spatial-Guided Model-Based Regression for 3D Hand Pose and Mesh Reconstruction",
+   "authors": [
+    "Hai-Feng Sun",
+    "Xiaozheng Zheng",
+    "Pengfei Ren",
+    "Jing-Yu Wang",
+    "Q. Qi",
+    "Jian-Xin Liao"
+   ],
+   "year": 2024,
+   "venue": "IEEE transactions on circuits and systems for video technology (Print)",
+   "url": "https://doi.org/10.1109/TCSVT.2023.3285153",
+   "arxiv_id": null,
+   "doi": "10.1109/TCSVT.2023.3285153",
+   "abstract": "3D hand reconstruction is an important technique for human-computer interaction. Interactive experience depends on the accuracy, efficiency, and robustness of the algorithm. Therefore, in this paper, we first propose a balanced framework called spatial-aware regression (SAR) to achieve precise and fast reconstruction. SAR can bridge convolutional networks and graph-structure networks more effectively than existing frameworks to fully exploit extracted spatial information using a novel spatial-aware initial graph building module. In addition, SAR uses adaptive-GCN to make keypoints interact efficiently and effectively; and regresses 2.5D belief maps to characterize uncertainty. SAR is highly flexible because it can predict an arbitrary number of keypoints and apply pose-guided refinement for coarse to fine regression. To produce more rational results for challenging cases and mitigate 3D label reliance, we also propose a more robust model-based framework called spatial-guided model-based regression (SMR) that is based on SAR. There are two critical designs of SMR: 1) it uses SAR to enhance the features with pose information to help the regression of hand model parameters; and 2) it regresses parameters in a spatially aware manner that is similar to SAR. Experiments demonstrate that the proposed frameworks surpass existing fully-supervised approaches on the FreiHAND, HO-3D, RHD, and STB datasets. Also, the performances of the proposed frameworks under weakly/self-supervised settings outperform other competitors. Meanwhile, the proposed frameworks are accurate and efficient",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Instance-Aware Contrastive Learning for Occluded Human Mesh Reconstruction",
+   "authors": [
+    "Mi-Gyeong Gwon",
+    "Gi-Mun Um",
+    "Won-Sik Cheong",
+    "Wonjun Kim"
+   ],
+   "year": 2024,
+   "venue": "Computer Vision and Pattern Recognition",
+   "url": "https://doi.org/10.1109/CVPR52733.2024.01004",
+   "arxiv_id": null,
+   "doi": "10.1109/CVPR52733.2024.01004",
+   "abstract": "",
+   "source": "s2",
+   "category": "Occlusion & In-the-Wild Recovery",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "TORE: Token Reduction for Efficient Human Mesh Recovery with Transformer Supplementary Material",
+   "authors": [
+    "Zhiyang Dou",
+    "Qing-Xuan Wu",
+    "Cheng Lin",
+    "Ze-Yu Cao",
+    "Qiang-Qiang Wu",
+    "Weilin Wan",
+    "Taku Komura",
+    "Wen-Ping Wang",
+    "Tencent Games"
+   ],
+   "year": null,
+   "venue": "",
+   "url": "https://www.semanticscholar.org/paper/d9f57c75d47af86501e3e1f5ed71db1f11aca8a7",
+   "arxiv_id": null,
+   "doi": null,
+   "abstract": "",
+   "source": "s2",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "HandSSCA: 3D Hand Mesh Reconstruction with State Space Channel Attention from RGB images",
+   "authors": [
+    "Zixun Jiao",
+    "Xi-Han Wang",
+    "Quan-Li Gao"
+   ],
+   "year": null,
+   "venue": "",
+   "url": "https://www.semanticscholar.org/paper/dc656d27617fe9dbc2c3876ec3733693cb0acde5",
+   "arxiv_id": null,
+   "doi": null,
+   "abstract": "",
+   "source": "s2",
+   "category": "Hand, Face & Expressive Mesh",
+   "added": "2026-12-15"
   }
  ]
 }
