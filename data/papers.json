@@ -5830,6 +5830,49 @@
    "source": "s2",
    "category": "Hand, Face & Expressive Mesh",
    "added": "2026-12-15"
+  },
+  {
+   "title": "OmniHMR: Non-parametric Human Mesh Recovery across Ages and Anatomies",
+   "authors": [
+    "Agelos Kratimenos",
+    "Georgios Chatzichristodoulou",
+    "Yufu Wang",
+    "Petros Maragos",
+    "Kostas Daniilidis"
+   ],
+   "year": 2026,
+   "submitted_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13981",
+   "arxiv_id": "2612.13981",
+   "abstract": "Human mesh recovery has matured, but the range of bodies it can represent has not grown with it: infants and toddlers come out at adult size, and people with limb loss are given limbs they do not have. These failures reflect the limitations of regressing a body model's parameters, which restricts predictions to a predefined family of body shapes typically learned from regular adult scans. We introduce OmniHMR, a single-image human mesh recovery network that predicts mesh vertices directly rather than body model parameters. A shared vertex representation allows annotations from infant, child and adult body models to supervise the same network without restricting its predictions to a single model's shape space. Missing limbs are represented by simply omitting the corresponding vertices. The network first localises vertices and identifies missing limbs in the image, and then combines these predictions with image features to estimate metric 3D geometry. We also construct additional training data to improve coverage of infants, young children and people with limb loss, who are underrepresented in existing datasets. On MINI-RGBD, OmniHMR recovers infants at the correct scale, while the baselines make them 1.8 to 2.7 times too large. For toddlers in CMU Panoptic, it achieves an MPJPE of 80.1 mm, compared with 101-206 mm for the baselines. The method also detects 98% of missing arms and 100% of missing legs on the LimbLoss benchmark. On adults, OmniHMR achieves lower MPJPE than SAM 3D Body on 3DPW and RICH. Recovering everyone begins with a representation that accommodates differences in age and anatomy",
+   "comment": "",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-21"
+  },
+  {
+   "title": "Efficient 3D Human Mesh Recovery via Shortcut Score-Guided Diffusion",
+   "authors": [
+    "Mingkang Ma",
+    "Jianfu Zhang",
+    "Liqing Zhang",
+    "Yiyi Zhang"
+   ],
+   "year": 2026,
+   "submitted_at": "2026-12-08",
+   "updated_at": "2026-12-08",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12390",
+   "arxiv_id": "2612.12390",
+   "abstract": "Diffusion-based refinement improves monocular 3D human mesh recovery by fitting an initial body pose to observed keypoints, but repeated denoising can cost more time than the initial regression. We introduce FastScoreHMR, a step-size-conditioned denoiser for the inversion and sampling procedure used by ScoreHMR. A self-consistency objective relates one large denoising step to two smaller ones, and keypoint-guided refinement adjusts the pose using the observed image. On 3DPW, FastScoreHMR reduces refinement time from 50 to 2.5 ms per frame while increasing Procrustes-aligned mean per-joint position error from 51.1 to 51.4 mm. Including the HMR 2.0b initialization, the reported latency falls from approximately 75 to 27.5 ms per frame, a $2.7\\times$ end-to-end speedup. Code is available at https://anonymous.4open.science/r/FastScoreHMR-3B2B/",
+   "comment": "9 pages, 2 figures",
+   "journal_ref": "",
+   "source": "arxiv",
+   "category": "Full-Body Human Mesh Recovery",
+   "added": "2026-12-21"
   }
  ]
 }

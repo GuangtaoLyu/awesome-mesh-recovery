@@ -2,7 +2,7 @@
 
 A weekly auto-updated list of human/hand mesh and motion recovery papers, with embodied motion-to-robot research.
 
-*Recovery papers: 273 | Embodied papers: 24*
+*Recovery papers: 275 | Embodied papers: 24*
 
 > 🤖 Auto-updated weekly by GitHub Actions (multi-source: arXiv + DBLP + Semantic Scholar + Crossref). Includes arXiv preprints; code links are shown when verified.
 
@@ -66,6 +66,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **D-PoSE: Depth as an Intermediate Representation for 3D Human Pose and Shape Estimation** (ICVR 2026) — [Paper](https://arxiv.org/abs/2410.04889) · [Code](https://github.com/nvasilik/D-PoSE)
 - **DETRAM: End-to-end DEtection, Tracking and Recovery of HumAn Meshes** (arXiv 2026) — [Paper](https://arxiv.org/abs/2607.09089)
 - **DiffProxy: Multi-View Human Mesh Recovery via Diffusion-Generated Dense Proxies** (ECCV 2026) — [Paper](https://arxiv.org/abs/2601.02267) · [Code](https://github.com/wrk226/DiffProxy)
+- **Efficient 3D Human Mesh Recovery via Shortcut Score-Guided Diffusion** (arXiv 2026) — [Paper](https://arxiv.org/abs/2612.12390)
 - **Egocentric Whole-Body Human Mesh Recovery with Prior-Guided Learning** (ICIP 2026) — [Paper](https://arxiv.org/abs/2605.08606) · [Code](https://github.com/naso06/EgoSMPLX)
 - **Fall Risk and Gait Analysis in Community-Dwelling Older Adults using World-Spaced 3D Human Mesh Recovery** (arXiv 2026) — [Paper](https://arxiv.org/abs/2604.11961)
 - **Fast SAM 3D Body: Accelerating SAM 3D Body for Real-Time Full-Body Human Mesh Recovery** (arXiv 2026) — [Paper](https://arxiv.org/abs/2603.15603)
@@ -78,6 +79,7 @@ From human/hand recovery to robot retargeting, teleoperation and tracking. **arX
 - **Multi-HMR 2: Multi-Person Camera-Centric Human Detection, Mesh Recovery and Tracking** (arXiv 2026) — [Paper](https://arxiv.org/abs/2606.14841)
 - **Multiview Multi-Person Human Mesh Recovery Under Large Scenes with Occlusions** (arXiv 2026) — [Paper](https://arxiv.org/abs/2607.24302)
 - **MuNet: A Mutualistic Network for Joint 3D Human Mesh Recovery and 3D Clothed Human Reconstruction from Single Images** (2026) — [Paper](https://arxiv.org/abs/2605.25861) · [Code](https://github.com/starVisionTeam/MuNet)
+- **OmniHMR: Non-parametric Human Mesh Recovery across Ages and Anatomies** (arXiv 2026) — [Paper](https://arxiv.org/abs/2612.13981)
 - **Patient4D: Temporally Consistent Patient Body Mesh Recovery from Monocular Operating Room Video** (arXiv 2026) — [Paper](https://arxiv.org/abs/2603.17178)
 - **ResiHMR: Residual-Limb Aware Single-Image 3D Human Mesh Recovery for Individuals with Limb Loss** (arXiv 2026) — [Paper](https://arxiv.org/abs/2604.28025)
 - **SAM 3D Body: Robust Full-Body Human Mesh Recovery** (arXiv 2026) — [Paper](https://arxiv.org/abs/2602.15989) · [Code](https://github.com/facebookresearch/sam-3d-body)
